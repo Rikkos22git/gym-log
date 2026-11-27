@@ -267,11 +267,19 @@ select {
   .main {
     width: 100%;
     padding: 1.5rem 2.5rem 4rem;
-    margin: 0;
-    max-width: 44rem;
+    margin: 0 auto;
+    max-width: 48rem;
   }
-  .main:has(.screen-wide) {
-    max-width: 64rem;
+  .history-month {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .history-month .stamp-card {
+    position: sticky;
+    top: 1.5rem;
+    margin: 0;
   }
 }
 
@@ -661,7 +669,6 @@ select {
 }
 
 .stamp-card {
-  max-width: 24rem;
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 0.125rem;
@@ -759,6 +766,7 @@ a.stamp {
 }
 .ex-row-sets {
   align-items: flex-start;
+  flex-wrap: nowrap;
 }
 .ex-label {
   flex: none;
@@ -844,6 +852,8 @@ a.stamp {
 
 /* Reps cells */
 .cells {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.625rem;

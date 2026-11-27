@@ -69,7 +69,17 @@ export default function App() {
             Your browser didn't allow saving. Recent changes may be lost if you close this page. Export a backup from Settings.
           </p>
         )}
-        <Suspense fallback={null}>{screen}</Suspense>
+        <Suspense
+          fallback={
+            <div className="screen screen-wide">
+              <header className="screen-head">
+                <h1>Progress</h1>
+              </header>
+            </div>
+          }
+        >
+          {screen}
+        </Suspense>
       </main>
     </div>
   )

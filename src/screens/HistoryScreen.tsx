@@ -46,6 +46,7 @@ export function HistoryScreen() {
         months.map((m) => (
           <section key={m.label} className="group" aria-label={m.label}>
             <h2 className="group-title">{m.label}</h2>
+            <div className="history-month">
             <StampCard sessions={m.items} />
             <ul className="list">
               {m.items.map((s) => {
@@ -77,6 +78,7 @@ export function HistoryScreen() {
                 )
               })}
             </ul>
+            </div>
           </section>
         ))
       )}

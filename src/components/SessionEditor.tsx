@@ -76,6 +76,10 @@ export function SessionEditor({ session, onChange }: { session: Session; onChang
         {detail && (
           <SetDetails
             entry={detail}
+            lastReps={(() => {
+              const prev = lastTime(data.sessions, detail.exerciseId, session)
+              return prev ? doneSets(prev.exercise).map((s) => s.reps) : []
+            })()}
             unit={unit}
             onChange={(fn) => setExercise(detail.id, fn)}
             onRemove={() => removeExercise(detail.id)}
@@ -254,11 +258,13 @@ function RepsCell({
 
 function SetDetails({
   entry,
+  lastReps,
   unit,
   onChange,
   onRemove,
 }: {
   entry: SessionExercise
+  lastReps: number[]
   unit: Unit
   onChange: (fn: (e: SessionExercise) => SessionExercise) => void
   onRemove: () => void
@@ -276,7 +282,13 @@ function SetDetails({
             <SwipeRow label={`set ${i + 1}`} onDelete={() => deleteSet(s.id)}>
               <div className="set-line">
                 <span className="set-num">Set {i + 1}</span>
-                <CountStepper label={`set ${i + 1} reps`} value={s.reps} onChange={(reps) => patchSet(s.id, { reps })} suffix="reps" />
+                <CountStepper
+                  label={`set ${i + 1} reps`}
+                  value={s.reps}
+                  placeholder={lastReps[i] ?? lastReps.at(-1) ?? null}
+                  onChange={(reps) => patchSet(s.id, { reps: reps === 0 ? null : reps })}
+                  suffix="reps"
+                />
                 <WeightStepper
                   compact
                   label={`set ${i + 1} weight`}

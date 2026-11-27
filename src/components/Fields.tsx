@@ -84,6 +84,7 @@ export function CountStepper({
   min = 0,
   max = 99,
   suffix,
+  placeholder,
 }: {
   value: number | null
   onChange: (n: number | null) => void
@@ -91,11 +92,13 @@ export function CountStepper({
   min?: number
   max?: number
   suffix?: string
+  /** Shown faintly while empty; also where + and − start from. */
+  placeholder?: number | null
 }) {
-  const v = value ?? 0
+  const v = value ?? placeholder ?? 0
   return (
     <div className="stepper stepper-compact" role="group" aria-label={label}>
-      <button type="button" className="stepper-btn" aria-label={`Fewer ${label}`} disabled={v <= min} onClick={() => onChange(Math.max(min, v - 1))}>
+      <button type="button" className="stepper-btn" aria-label={`Fewer ${label}`} disabled={value != null && v <= min} onClick={() => onChange(Math.max(min, value == null ? v : v - 1))}>
         <Icon name="minus" />
       </button>
       <label className="stepper-value">
@@ -106,7 +109,7 @@ export function CountStepper({
           pattern="[0-9]*"
           autoComplete="off"
           value={value == null ? '' : String(value)}
-          placeholder="0"
+          placeholder={placeholder != null ? String(placeholder) : '–'}
           onFocus={(e) => {
             const t = e.currentTarget
             requestAnimationFrame(() => t.select())
@@ -122,7 +125,7 @@ export function CountStepper({
           </span>
         )}
       </label>
-      <button type="button" className="stepper-btn" aria-label={`More ${label}`} disabled={v >= max} onClick={() => onChange(Math.min(max, v + 1))}>
+      <button type="button" className="stepper-btn" aria-label={`More ${label}`} disabled={value != null && v >= max} onClick={() => onChange(Math.min(max, value == null ? Math.max(v, 1) : v + 1))}>
         <Icon name="plus" />
       </button>
     </div>
