@@ -4,7 +4,7 @@ import { useStore } from '../lib/store'
 import { deleteSession, hasDoneSets, upsertSession } from '../lib/actions'
 import { formatLong } from '../lib/dates'
 import type { Session } from '../lib/types'
-import { SessionEditor } from '../components/SessionEditor'
+import { SessionEditor, SetProgress } from '../components/SessionEditor'
 import { ConfirmSheet } from '../components/ConfirmSheet'
 import { Icon } from '../components/Icon'
 
@@ -54,6 +54,7 @@ export function SessionScreen({ id }: { id: string }) {
             <input type="date" value={draft.date} max="9999-12-31" onChange={(e) => e.target.value && setDraft({ ...draft, date: e.target.value })} />
             <span aria-hidden="true">{formatLong(draft.date)}</span>
           </label>
+          <SetProgress session={draft} />
         </div>
       </header>
 

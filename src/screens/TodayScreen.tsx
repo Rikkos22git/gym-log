@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useStore } from '../lib/store'
 import { hasDoneSets, saveDraft, startSession } from '../lib/actions'
 import { formatLong, todayISO } from '../lib/dates'
-import { SessionEditor } from '../components/SessionEditor'
+import { SessionEditor, SetProgress } from '../components/SessionEditor'
 import { ConfirmSheet } from '../components/ConfirmSheet'
 import { Icon } from '../components/Icon'
 
@@ -77,6 +77,7 @@ export function TodayScreen() {
             />
             <span aria-hidden="true">{formatLong(draft.date)}</span>
           </label>
+          <SetProgress session={draft} />
         </div>
         <button type="button" className="btn-text btn-text-danger" onClick={() => setConfirmDiscard(true)}>
           Discard

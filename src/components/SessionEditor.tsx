@@ -306,3 +306,11 @@ function SetDetails({
     </div>
   )
 }
+
+/** "5 of 9 sets done", shown under the session date. */
+export function SetProgress({ session }: { session: Session }) {
+  const total = session.exercises.reduce((n, e) => n + e.sets.length, 0)
+  const done = session.exercises.reduce((n, e) => n + e.sets.filter((s) => s.reps != null && s.reps > 0).length, 0)
+  if (total === 0) return null
+  return <p className="session-progress">{done === total ? `All ${total} sets done` : `${done} of ${total} sets done`}</p>
+}
