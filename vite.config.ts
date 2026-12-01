@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react'
 // keeps one stable address — localStorage is per address, so a changing IP
 // would look like an empty app.
 export default defineConfig({
+  // Relative URLs so the build works under GitHub Pages' /gym-log/ sub-path.
+  base: './',
   plugins: [react()],
   server: { allowedHosts: ['.local'] },
   preview: { allowedHosts: ['.local'] },

@@ -11,3 +11,9 @@ createRoot(document.getElementById('root')!).render(
     </StoreProvider>
   </StrictMode>,
 )
+
+// Offline support for the Home Screen app (production builds only).
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {})
+  navigator.storage?.persist?.().catch(() => {})
+}

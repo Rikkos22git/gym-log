@@ -4,7 +4,7 @@ Personal workout tracker: Vite + React + TypeScript + Recharts, data in localSto
 
 ## Commands
 - `npm run dev` — dev server on the LAN (`--host`), open the printed Network URL on the iPhone
-- `npm run build` — typecheck (`tsc -b`) + production build; must pass with no errors
+- `npm run build` — typecheck (`tsc -b`) + production build + `scripts/build-sw.mjs` (writes `dist/sw.js`); must pass with no errors
 - `npm run preview` — serve the production build on the LAN
 
 ## Invariants
@@ -12,6 +12,8 @@ Personal workout tracker: Vite + React + TypeScript + Recharts, data in localSto
 - Weights are stored in kg; convert only for display/input (`src/lib/units.ts`).
 - Sessions reference exercises by id, so renaming an exercise keeps its history.
 - No new dependencies without asking. No features beyond PRODUCT.md (no accounts, sync, social, AI, notifications).
+- Offline: `dist/sw.js` precaches every file in `dist/` (template `scripts/sw.js`, cache-first, new version takes over on the next launch). Keep `base: './'` and relative URLs: the app is served from a sub-path.
+- Deploy: pushing to `main` builds and publishes to GitHub Pages (`.github/workflows/deploy.yml`).
 - Motion goes through `src/lib/spring.ts` and must respect `prefers-reduced-motion`.
 
 ## Docs
