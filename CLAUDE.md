@@ -16,3 +16,4 @@ Personal workout tracker: Vite + React + TypeScript + Recharts, data in localSto
 
 ## Docs
 - PRODUCT.md — product truth; DESIGN.md — visual system; `.impeccable/surfaces/` — direction contract.
+- `docs/handoff-iphone-pwa.md` — **current phase**: host as a Home Screen web app on GitHub Pages. Start here.
