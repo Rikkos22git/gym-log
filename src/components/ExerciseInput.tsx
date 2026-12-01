@@ -12,18 +12,19 @@ export function ExerciseInput({
   exclude = [],
   onPick,
   onCreate,
-  placeholder = 'Add exercise',
+  label = 'Add exercise',
 }: {
   exercises: Exercise[]
   exclude?: string[]
   onPick: (exercise: Exercise) => void
   onCreate: (name: string) => void
-  placeholder?: string
+  label?: string
 }) {
   const [text, setText] = useState('')
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(0)
   const listId = useId()
+  const inputId = useId()
 
   const query = normalizeName(text).toLowerCase()
   const matches = useMemo(() => {
@@ -53,17 +54,20 @@ export function ExerciseInput({
 
   return (
     <div className="combo">
+      <label className="field-label" htmlFor={inputId}>
+        {label}
+      </label>
       <div className="combo-field">
         <Icon name="plus" className="combo-icon" />
         <input
+          id={inputId}
           type="text"
           role="combobox"
           aria-expanded={open && options.length > 0}
           aria-controls={listId}
           aria-autocomplete="list"
           aria-activedescendant={open && options[active] ? `${listId}-${active}` : undefined}
-          aria-label={placeholder}
-          placeholder={placeholder}
+          placeholder="e.g. Bench press"
           autoComplete="off"
           autoCapitalize="words"
           enterKeyHint="done"

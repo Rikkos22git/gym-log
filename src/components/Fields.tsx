@@ -3,6 +3,19 @@ import type { Unit } from '../lib/types'
 import { STEP, formatNumber, fromDisplay, parseNumber, toDisplay } from '../lib/units'
 import { Icon } from './Icon'
 
+/**
+ * Select the field's text on focus so a typed digit replaces it. Select now, then once more
+ * after the browser's own tap handling — but only if nothing was typed in between, or a fast
+ * first keystroke would be selected and overwritten by the next.
+ */
+export function selectOnFocus(t: HTMLInputElement) {
+  const before = t.value
+  t.select()
+  requestAnimationFrame(() => {
+    if (document.activeElement === t && t.value === before) t.select()
+  })
+}
+
 /** Weight in the current unit with −/+ steppers and a typeable field. Value is kg. */
 export function WeightStepper({
   valueKg,
@@ -48,11 +61,10 @@ export function WeightStepper({
           inputMode="decimal"
           autoComplete="off"
           value={text}
-          placeholder={placeholderKg != null ? formatNumber(placeholderKg, unit) : '0'}
+          placeholder={placeholderKg != null ? formatNumber(placeholderKg, unit) : '–'}
           onFocus={(e) => {
             focused.current = true
-            const t = e.currentTarget
-            requestAnimationFrame(() => t.select())
+            selectOnFocus(e.currentTarget)
           }}
           onBlur={() => {
             focused.current = false
@@ -110,10 +122,7 @@ export function CountStepper({
           autoComplete="off"
           value={value == null ? '' : String(value)}
           placeholder={placeholder != null ? String(placeholder) : '–'}
-          onFocus={(e) => {
-            const t = e.currentTarget
-            requestAnimationFrame(() => t.select())
-          }}
+          onFocus={(e) => selectOnFocus(e.currentTarget)}
           onChange={(e) => {
             const digits = e.target.value.replace(/\D/g, '').slice(0, 2)
             onChange(digits === '' ? null : Math.min(max, Number(digits)))

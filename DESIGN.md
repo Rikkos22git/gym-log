@@ -1,362 +1,302 @@
 ---
 name: Gym Log
-description: A personal strength-training log inked like a dojo attendance card; paper, sumi ink, indigo, one vermilion seal.
+description: A personal strength-training log that looks and behaves like a built-in iPhone app; grouped lists, system type, one orange accent.
 colors:
-  shu: "#c23a22"
-  shu-dark: "#ee6a4c"
-  on-shu: "#ffffff"
-  on-shu-dark: "#10141c"
-  indigo: "#2c3b57"
-  indigo-dark: "#a9bbdf"
-  sumi-ink: "#1c1f26"
-  paper-ink-dark: "#eceae4"
-  ink-secondary: "#464b55"
-  ink-secondary-dark: "#c2c5cc"
-  ink-tertiary: "#5f6470"
-  ink-tertiary-dark: "#9aa0ab"
-  cool-paper: "#f2f2ee"
-  indigo-black: "#10141c"
-  paper-raised: "#fafaf7"
-  indigo-raised-dark: "#182030"
-  paper-pressed: "#e9e9e3"
-  indigo-pressed-dark: "#1f2839"
-  hairline: "#d8d8d0"
-  hairline-dark: "#283143"
-  control-edge: "#8c8c84"
-  control-edge-dark: "#5f6c85"
-  danger: "#a32116"
-  danger-dark: "#ff8a78"
-  danger-wash: "#f6e3df"
-  danger-wash-dark: "#3a1f1d"
-  chart-grid: "#e0e0d8"
-  chart-grid-dark: "#232c3d"
-  chart-axis: "#b9b9af"
-  chart-axis-dark: "#3d485d"
+  accent-orange: "#ff9500"
+  accent-orange-dark: "#ff9f0a"
+  accent-orange-text: "#c93400"
+  on-accent: "#000000"
+  grouped-background: "#f2f2f7"
+  grouped-background-dark: "#000000"
+  cell: "#ffffff"
+  cell-dark: "#1c1c1e"
+  cell-elevated-dark: "#2c2c2e"
+  fill: "#e9e9ee"
+  fill-dark: "#2c2c2e"
+  label: "#000000"
+  label-dark: "#ffffff"
+  secondary-label: "#48484d"
+  secondary-label-dark: "#d1d1d6"
+  tertiary-label: "#6c6c70"
+  tertiary-label-dark: "#98989f"
+  separator: "#c6c6c8"
+  separator-dark: "#38383a"
+  control-edge: "#8e8e93"
+  control-edge-dark: "#6c6c70"
+  destructive: "#d70015"
+  destructive-dark: "#ff6961"
+  destructive-tint: "#fde8e8"
+  destructive-tint-dark: "#3b1a1a"
 typography:
-  display:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif"
-    fontSize: "2rem"
-    fontWeight: 750
-    lineHeight: 1.1
-    letterSpacing: "-0.022em"
-  headline:
+  large-title:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
+    fontSize: "2.125rem"
+    fontWeight: 700
+    lineHeight: 1.2
+    letterSpacing: "0.01em"
+  title:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
     fontSize: "1.375rem"
     fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "-0.012em"
-  numeral:
+    lineHeight: 1.25
+    letterSpacing: "0.005em"
+  section-header:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
-    fontSize: "min(1.625rem, 34px)"
+    fontSize: "1.25rem"
     fontWeight: 700
-    lineHeight: 1
-    fontFeature: "tnum"
-  title:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 650
-    lineHeight: 1.4
+    lineHeight: 1.25
+    letterSpacing: "0.01em"
   body:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
-    fontSize: "1rem"
+    fontSize: "1.0625rem"
     fontWeight: 400
-    lineHeight: 1.4
+    lineHeight: 1.3
+    letterSpacing: "-0.008em"
     fontFeature: "tnum"
-  body-secondary:
+  numeral:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
+    fontSize: "1.625rem"
+    fontWeight: 600
+    lineHeight: 1
+    fontFeature: "tnum"
+  subhead:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
     fontSize: "0.9375rem"
     fontWeight: 400
-    lineHeight: 1.4
-  label:
+    lineHeight: 1.3
+  footnote:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
     fontSize: "0.8125rem"
-    fontWeight: 600
-    lineHeight: 1.4
-  caption:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
-    fontSize: "0.75rem"
-    fontWeight: 600
-    lineHeight: 1.2
+    fontWeight: 500
+    lineHeight: 1.35
   tab-label:
     fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif"
-    fontSize: "min(0.6875rem, 13px)"
+    fontSize: "0.6875rem"
     fontWeight: 500
-    lineHeight: 1.2
+    letterSpacing: "0.01em"
 rounded:
-  seal: "0.375rem"
-  sm: "0.5rem"
-  md: "0.625rem"
-  lg: "0.75rem"
-  sheet: "1rem"
+  field: "10px"
+  card: "12px"
+  primary-button: "14px"
+  sheet: "14px"
+  pill: "999px"
 spacing:
-  2xs: "0.125rem"
-  xs: "0.375rem"
-  sm: "0.625rem"
-  md: "0.75rem"
-  lg: "1rem"
-  gutter: "1.25rem"
-  group: "1.75rem"
+  inset: "16px"
+  gap-sm: "8px"
+  gap-md: "12px"
+  section: "28px"
+  target: "44px"
 components:
   button-primary:
-    backgroundColor: "{colors.shu}"
-    textColor: "{colors.on-shu}"
-    typography: "{typography.title}"
-    rounded: "{rounded.lg}"
-    padding: "0 1.125rem"
-    height: "3.375rem"
+    backgroundColor: "{colors.accent-orange}"
+    textColor: "{colors.on-accent}"
+    typography: "{typography.body}"
+    rounded: "{rounded.primary-button}"
+    height: "52px"
   button-primary-disabled:
-    backgroundColor: "{colors.paper-pressed}"
-    textColor: "{colors.ink-tertiary}"
-  button-secondary:
-    backgroundColor: "{colors.paper-raised}"
-    textColor: "{colors.sumi-ink}"
-    rounded: "{rounded.lg}"
-    padding: "0 1.125rem"
-    height: "2.75rem"
-  button-quiet:
-    textColor: "{colors.indigo}"
-    rounded: "{rounded.lg}"
-    padding: "0 1.125rem"
-    height: "2.75rem"
+    backgroundColor: "{colors.fill}"
+    textColor: "{colors.tertiary-label}"
+  button-gray:
+    backgroundColor: "{colors.cell}"
+    textColor: "{colors.accent-orange-text}"
+    rounded: "{rounded.field}"
+    height: "44px"
+  button-plain:
+    textColor: "{colors.accent-orange-text}"
+    height: "44px"
   button-destructive:
-    backgroundColor: "{colors.danger-wash}"
-    textColor: "{colors.danger}"
-    rounded: "{rounded.lg}"
-    padding: "0 1.125rem"
-    height: "3.25rem"
-  button-start:
-    backgroundColor: "{colors.sumi-ink}"
-    textColor: "{colors.cool-paper}"
-    rounded: "{rounded.lg}"
-    padding: "0 1rem"
-    height: "2.75rem"
-  stepper-button:
-    backgroundColor: "{colors.paper-raised}"
-    textColor: "{colors.sumi-ink}"
-    rounded: "{rounded.md}"
-    size: "clamp(44px, 2.75rem, 52px)"
-  reps-cell:
-    textColor: "{colors.sumi-ink}"
-    typography: "{typography.numeral}"
-    rounded: "{rounded.md}"
-    width: "clamp(60px, 3.75rem, 76px)"
-    height: "clamp(56px, 3.5rem, 68px)"
-  reps-cell-done:
-    backgroundColor: "{colors.paper-raised}"
-  set-seal:
-    backgroundColor: "{colors.shu}"
-    textColor: "{colors.on-shu}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.seal}"
-    size: "1.375rem"
+    backgroundColor: "{colors.cell}"
+    textColor: "{colors.destructive}"
+    rounded: "{rounded.primary-button}"
+    height: "52px"
+  start-pill:
+    backgroundColor: "{colors.accent-orange}"
+    textColor: "{colors.on-accent}"
+    rounded: "{rounded.pill}"
+    height: "36px"
+    padding: "0 14px"
   text-field:
-    backgroundColor: "{colors.paper-raised}"
-    textColor: "{colors.sumi-ink}"
-    rounded: "{rounded.md}"
-    padding: "0 1rem"
-    height: "3rem"
-  segmented:
-    backgroundColor: "{colors.paper-pressed}"
-    rounded: "{rounded.lg}"
-    padding: "0.1875rem"
-  segmented-selected:
-    backgroundColor: "{colors.paper-raised}"
-    textColor: "{colors.sumi-ink}"
-    height: "2.75rem"
-  tab-bar:
-    textColor: "{colors.ink-tertiary}"
-    typography: "{typography.tab-label}"
-    height: "3.25rem"
-  tab-bar-active:
-    textColor: "{colors.sumi-ink}"
+    backgroundColor: "{colors.cell}"
+    textColor: "{colors.label}"
+    typography: "{typography.body}"
+    rounded: "{rounded.field}"
+    height: "44px"
+    padding: "0 16px"
+  grouped-list:
+    backgroundColor: "{colors.cell}"
+    rounded: "{rounded.card}"
   list-row:
-    backgroundColor: "{colors.cool-paper}"
-    textColor: "{colors.sumi-ink}"
-    padding: "0.75rem 0"
-    height: "4rem"
-  stamp-card:
-    backgroundColor: "{colors.paper-raised}"
-    rounded: "{rounded.md}"
-    padding: "0.5rem"
-  stamp-day-seal:
-    backgroundColor: "{colors.shu}"
-    textColor: "{colors.on-shu}"
-    width: "78%"
-  sheet:
-    backgroundColor: "{colors.cool-paper}"
-    rounded: "{rounded.sheet}"
-    padding: "1rem 1.25rem"
-  chart-card:
-    backgroundColor: "{colors.paper-raised}"
-    rounded: "{rounded.md}"
-    padding: "1rem 1rem 0.5rem"
+    backgroundColor: "{colors.cell}"
+    textColor: "{colors.label}"
+    padding: "11px 16px"
+  exercise-card:
+    backgroundColor: "{colors.cell}"
+    rounded: "{rounded.card}"
+    padding: "14px 16px 16px"
+  stepper-button:
+    backgroundColor: "{colors.fill}"
+    textColor: "{colors.label}"
+    rounded: "{rounded.field}"
+    size: "44px"
+  reps-cell:
+    backgroundColor: "{colors.cell}"
+    textColor: "{colors.label}"
+    typography: "{typography.numeral}"
+    rounded: "{rounded.field}"
+    width: "60px"
+    height: "56px"
+  reps-cell-done:
+    backgroundColor: "{colors.fill}"
+  done-mark:
+    backgroundColor: "{colors.accent-orange}"
+    textColor: "{colors.on-accent}"
+    rounded: "{rounded.pill}"
+    size: "22px"
+  calendar-day-trained:
+    backgroundColor: "{colors.accent-orange}"
+    textColor: "{colors.on-accent}"
+    rounded: "{rounded.pill}"
 ---
 
 # Design System: Gym Log
 
 ## Overview
 
-**Creative North Star: "The Stamp Card"**
+**Creative North Star: "The Native Logbook"**
 
-Training as attendance. The app is a dojo keiko card kept in sumi ink on cool paper: every finished set is inked with a small vermilion seal, and every saved session earns its stamp on the month card. Everything else stays quiet so the numbers (weight and reps) are the largest, clearest marks on the page, readable at a glance between sets in uneven gym light.
+Gym Log should feel like an app that came with the iPhone. Nothing is invented where iOS already has an answer. It uses grouped inset lists on the grouped gray, the system font with large bold titles, sheets that rise from the bottom, a translucent tab bar, a segmented control for the one setting, and swipe-left to delete. The owner glances at it between sets with tired hands, so recognition beats novelty. Every control should already be familiar before it is touched.
 
-The surface is flat and ruled rather than carded. Modules are divided by 1px hairlines, lists sit directly on the paper ground, and the few framed objects (the stamp card, chart cards, banners) carry a hairline border on a slightly raised paper, never a drop shadow. Controls are standard platform controls (tab bar, sheets, steppers, segmented control) drawn in the world's ink, so the app reads as an iPhone utility first and a stamp card second. It follows the system: light and dark come from `prefers-color-scheme` with no in-app switch, sizes are in rem so iOS Dynamic Type flows through (`font: -apple-system-body`), and `prefers-contrast: more` collapses secondary text to ink.
+Identity lives in a single decision: **system orange is the only accent**, and it marks what you are doing right now. That covers the primary action, the active tab, a finished set, a day you trained. Everything else is black, white and Apple's grays. Numbers (weights and reps) are the largest, heaviest things in each card, because logging speed is the product.
 
-The system refuses the category default for fitness trackers: a dark dashboard with a neon accent and pill chips.
+Light and dark follow the system setting, and there is no in-app appearance switch. Dark mode is true black at the base, with raised gray surfaces for cards and an extra step lighter inside sheets, matching iOS's elevated materials.
 
 **Key Characteristics:**
-- One vermilion, spent only on seals, stamped days, the primary Save action and the "Best" label.
-- Hairline-ruled modules on a flat paper ground; no drop-shadowed cards.
-- Tabular numerals everywhere; numbers outrank every label.
-- Platform controls at 44px minimum, clamped so Dynamic Type grows them without breaking rows.
-- Springs, not durations, for everything the hand moves; one 420ms seal press for the signature moment.
+- Grouped inset lists and cards (12px corners) on the grouped background, with thin separators inset 16px from the leading edge.
+- The system font only; a 34px bold large title on every screen; tabular numerals everywhere.
+- One accent, system orange, used as a fill with black text, or as a deeper orange when it is text.
+- 44px minimum for every tap target, and number controls that grow with Dynamic Type up to a clamp.
+- Springs for anything that moves (sheets, swipe rows, new sets and exercises), all interruptible, all instant under Reduce Motion.
 
 ## Colors
 
-A cool, near-monochrome ink-on-paper palette with one indigo for data and one vermilion for the seal. Each token has a light value and a `-dark` counterpart that swaps in under `prefers-color-scheme: dark`.
+Apple's grouped palette with one warm accent. Gray carries structure, and orange carries "now".
 
 ### Primary
-- **Shu Vermilion** (`shu` / `shu-dark`): the seal. Fills the numbered seal on a done set cell, the stamped days on the History card, the primary "Save workout" button, the "Best" label in chart tooltips, the text caret, and (at 24%) text selection. Light text on it is white (`on-shu`, 5.35:1); in dark mode text on it is the indigo-black ground (`on-shu-dark`, 5.97:1). The light value is deliberately deeper than the contract's #D2462B so white button text passes 4.5:1.
-
-### Secondary
-- **Sumi Indigo** (`indigo` / `indigo-dark`): secondary data and actions. Links, quiet and text buttons, "Last time" values, per-set weight overrides, "+ Set", the chart series line and dots, and the focus ring (the focus and series roles alias this token in code).
+- **System Orange** (#ff9500 light, #ff9f0a dark): the fill for the Save workout button, the Start pill, the done-mark on a logged set, trained days in the History calendar, and the sidebar brand tile. It always sits under black text (9.5:1 light, 10.2:1 dark), never white, because white on orange fails contrast.
+- **Deep Orange** (#c93400): the light-mode orange for anything that is *text* or a thin line: plain buttons (Cancel, Save, Done, + Set, Show numbers), the active tab, the date, links, focus rings, the caret, and the progress-chart line. It reads 5.3:1 on white and 4.7:1 on the grouped gray. In dark mode the regular orange (#ff9f0a) already passes, so it serves both roles.
 
 ### Neutral
-- **Sumi Ink** (`sumi-ink`) / **Paper Ink** (`paper-ink-dark`): all primary text and numerals; the Start button fill.
-- **Ink Secondary** (`ink-secondary` / `-dark`): supporting copy, list subtitles, field labels, banners.
-- **Ink Tertiary** (`ink-tertiary` / `-dark`): metadata, units, placeholders and ghosted last-time reps, inactive tab labels.
-- **Cool Paper** (`cool-paper`) / **Indigo-Black** (`indigo-black`): the ground for screens, lists and sheets.
-- **Paper Raised** (`paper-raised`) / **Indigo Raised** (`indigo-raised-dark`): framed objects (stamp card, chart cards, banners), fields, stepper buttons, filled cells, the selected segment.
-- **Paper Pressed** (`paper-pressed`) / **Indigo Pressed** (`indigo-pressed-dark`): pressed rows, hover on icon buttons, the active sidebar item, the segmented track, disabled primary.
-- **Hairline** (`hairline` / `-dark`): 1px dividers between modules, list rows, sheet heads and the tab bar edge. Decorative only.
-- **Control Edge** (`control-edge` / `-dark`): the edge of anything you can operate (stepper buttons, fields, secondary buttons, dashed empty cells, the sheet grabber, chevrons). Meets 3:1 against the ground.
-- **Danger** (`danger` / `-dark`) on **Danger Wash** (`danger-wash` / `-dark`): destructive buttons, swipe-to-delete, error banners and form errors.
-- **Chart Grid / Chart Axis** (`chart-grid`, `chart-axis` / `-dark`): horizontal grid lines and axis strokes in Progress charts.
+- **Grouped Background** (#f2f2f7 light, #000000 dark): the page behind every list and card.
+- **Cell** (#ffffff light, #1c1c1e dark; #2c2c2e inside sheets in dark): list rows, exercise cards, charts, text fields, the calendar.
+- **Fill** (#e9e9ee light, #2c2c2e dark): stepper buttons, the segmented-control track, a logged reps cell, pressed rows, and disabled primary buttons.
+- **Label** (#000000 / #ffffff): titles, names and numbers.
+- **Secondary Label** (#48484d / #d1d1d6): list subtitles and supporting lines.
+- **Tertiary Label** (#6c6c70 / #98989f): metadata, hints, field headers, tab labels and every placeholder. It is a solid color tuned to 4.5:1 or better, not iOS's translucent gray, which fails contrast.
+- **Separator** (#c6c6c8 / #38383a): hairline dividers between rows.
+- **Control Edge** (#8e8e93 / #6c6c70): the 1px border of text fields and empty reps cells, at 3:1 or better against the cell.
+- **Destructive** (#d70015 / #ff6961, with a #fde8e8 / #3b1a1a tint for error banners): Discard, Delete workout, the swipe-delete action (always #d70015 with white text) and error text.
 
 ### Named Rules
-**The One Seal Rule.** Vermilion appears only as a seal (done set, stamped day, the sidebar brand mark) or on the single primary Save action and the "Best" label. Never use it for decoration, headings, selection states, or anything destructive.
+**The One Accent Rule.** Orange is the only hue besides destructive red. A second accent, a gradient or a colored section background is never allowed. If something needs emphasis and isn't "now", use weight or size.
 
-**The Separate Danger Rule.** Destructive actions use `danger` on `danger-wash`, never vermilion. A seal means "done"; it must never also mean "delete".
+**The Fill-or-Text Rule.** Orange as a surface uses #ff9500 or #ff9f0a under black text. Orange as text or a line on a light surface uses #c93400. Never put white text on orange.
 
-**The Two-Edge Rule.** Hairlines (`hairline`) divide; control edges (`control-edge`) bound things you can touch. Never draw a control with a hairline, or it falls below 3:1.
+**The Hint Is Not a Value Rule.** Placeholders use Tertiary Label. Text fields say "e.g. …", and number fields show last time's figure as a hint only. Nothing in a placeholder is ever saved.
 
 ## Typography
 
-**Display Font:** the system UI face (-apple-system / SF Pro, with system-ui, Segoe UI, Roboto fallbacks)
-**Body Font:** the same system face
-**Label/Mono Font:** none; tabular numerals (`font-variant-numeric: tabular-nums`, set on body) stand in for mono
+**Display Font:** System (-apple-system, SF Pro on Apple devices, with system-ui fallbacks)
+**Body Font:** System, the same stack
 
-**Character:** one platform face in heavy-to-regular weights. Hierarchy comes from size and weight steps (750 / 700 / 650 / 600), with tight negative tracking only on the two largest roles.
+**Character:** One family doing everything, as iOS does. Hierarchy comes from size and weight steps, never from a second face. The root follows the iPhone's text-size setting (`font: -apple-system-body`), so every rem scales with it.
 
 ### Hierarchy
-- **Display** (750, 2rem, 1.1, -0.022em): screen titles and the workout name at the top of a session.
-- **Headline** (700, 1.375rem, 1.2, -0.012em): exercise names in the session editor.
-- **Numeral** (700, min(1.625rem, 34px), tabular): weight in steppers and reps in set cells; compact steppers drop to 1.25rem. These are the largest marks inside an exercise block.
-- **Title** (650, 1.125rem): list row titles, group titles (700), sheet and chart titles (700, 1.0625rem), the Save button (650).
-- **Body** (400, 1rem, 1.4): the base, sized by Dynamic Type through `font: -apple-system-body`.
-- **Body Secondary** (400, 0.9375rem): screen subtitles, "Last time", list subtitles (two-line clamp), the date field, units.
-- **Label** (600, 0.8125rem): row labels ("Weight", "Reps"), chart subtitles, table headers, swipe action text.
-- **Caption** (600, 0.75rem): the set number inside a seal (750), per-set weight overrides, weekday under the day number.
-- **Tab Label** (500, min(0.6875rem, 13px); active 650): tab-bar labels, capped so they never wrap at large Dynamic Type.
+- **Large Title** (700, 2.125rem / 34px, 1.2): one per screen (Today, History, Progress, Workouts, Settings), or the workout name while you log.
+- **Title** (700, 1.375rem / 22px, 1.25): exercise names in the session editor and empty-state headlines.
+- **Section Header** (700, 1.25rem / 20px): month headers in History and section headers in Settings (iOS's "prominent" header style, not small capitals).
+- **Body** (400–600, 1.0625rem / 17px, 1.3): list titles (600), fields, buttons (600) and sheet titles (600).
+- **Numeral** (600, up to 1.625rem / 26px, tabular): weights in the stepper and reps in cells. These are the heaviest text inside a card.
+- **Subhead** (400, 0.9375rem / 15px): list subtitles, "Last time …", progress counts.
+- **Footnote** (500, 0.8125rem / 13px): field headers, hints, metadata, the Weight and Reps row labels.
+- **Tab Label** (500, 0.6875rem / 11px, capped at 13px): under the tab icons.
 
 ### Named Rules
-**The Numbers First Rule.** Within an exercise, the numerals are the largest type; nothing in the block may outsize the Numeral role except the exercise name.
-
-**The Capped Growth Rule.** Type and controls are in rem so Dynamic Type flows through, but anything inside a fixed-width row is capped with `min()` or `clamp()` (numerals at 34px, tab labels at 13px, controls 44–52px, cells 60–76px).
+**The Numbers First Rule.** Within an exercise card, the weight and the reps are always larger and heavier than the label beside them. If a design makes "Weight" louder than "25", it is wrong.
 
 ## Layout
 
-**Phone (below 56rem):** a single column, max 40rem, with a 1.25rem side gutter. A fixed tab bar (3.25rem plus the safe-area inset) carries five tabs over a translucent blurred ground (solid when `prefers-reduced-transparency`). Screen heads have 1.25rem top and 1rem bottom padding; groups are separated by 1.75rem.
+Phone first at 375–390px. Screens have 16px side padding, grouped lists run edge to edge within that padding, and row content and separators start 16px in from the card edge. Sections are separated by about 28px, and content inside a card by 8–12px.
 
-**Desktop (56rem and up):** a 15rem sidebar (the tab bar turned vertical, with the brand mark) beside one centred 48rem column used by every screen. History sets the 17rem stamp card beside the session list, sticky at 1.5rem from the top. Progress lays its chart cards in two columns.
+The tab bar sits fixed at the bottom with five tabs: Today, History, Progress, Workouts, Settings. The Save workout button is sticky just above it, on a fade into the background. At 56rem (896px) and wider the tab bar becomes a 16rem translucent sidebar, iPad-style, with the "Gym Log" brand tile on top. Content centres in a column up to 50rem wide. History puts the month calendar (18rem, sticky) beside the session list, and Progress shows its two charts side by side.
 
-**Session editor:** the session header (workout name, then a guide line "N of M sets done" under the date) scrolls with the page; it is not sticky, because at 200% Dynamic Type a sticky header took a third of the screen. The Save bar is sticky, sitting 0.75rem above the tab bar on phones and 1rem from the bottom on desktop, faded into the ground by a short gradient. Each exercise is a ruled block (1.125rem top, 1.25rem bottom) with a 3.5rem label column ("Weight", "Reps") and a stepper or a wrapping row of set cells.
-
-**Rhythm:** a small set of steps (0.125, 0.375, 0.625, 0.75, 1, 1.25, 1.75rem). Reps cells sit 0.625rem apart; rows within a block 0.875rem.
+Sheets rise from the bottom, are at most 34rem wide, and float 1.5rem above the bottom edge on desktop.
 
 ## Elevation & Depth
 
-Flat by default. Depth comes from tone (raised paper on the ground, pressed paper for state) and hairlines, not shadows. Shadows exist only on things that float above the page.
+Depth is tonal first. Cells sit on the grouped background, and in light mode they carry an almost invisible 1px shadow (`0 1px 2px rgba(0,0,0,0.06)`) that disappears in dark mode, where lighter grays do the lifting instead. Real shadows are kept for things that float: sheets (`0 -4px 30px rgba(0,0,0,0.16)`), the exercise-suggestion dropdown and chart tooltips (`0 10px 30px rgba(0,0,0,0.16)` plus a hairline ring), and the selected segment.
 
-### Shadow Vocabulary
-- **Sheet lift** (`box-shadow: 0 -8px 32px rgba(16, 20, 28, 0.18)`): bottom sheets, over a `--scrim` backdrop.
-- **Popover** (`box-shadow: 0 8px 24px rgba(16, 20, 28, 0.14)`): the exercise-name combobox list.
-- **Tooltip** (`box-shadow: 0 4px 16px rgba(16, 20, 28, 0.14)`): chart tooltips.
-- **Segment lift** (`box-shadow: 0 1px 3px rgba(16, 20, 28, 0.12)`): the selected segment of a segmented control, as on iOS.
-- **Seal knockout** (`box-shadow: 0 0 0 2px var(--bg)`): a ground-coloured ring that separates a set seal from the cell edge it overlaps. Not a shadow.
+Translucency is used in exactly one place: the tab bar and desktop sidebar, a material (`blur(20px) saturate(180%)` over 78–80% white or near-black) that content scrolls beneath. With Reduce Transparency on, it becomes solid.
 
 ### Named Rules
-**The Floating-Only Rule.** Only sheets, popovers, tooltips and the selected segment cast a shadow. Cards, cells, lists and banners stay flat, framed by a hairline when they need a frame.
+**The One Material Rule.** Only the navigation layer is translucent. Content, cards and sheets are opaque.
 
 ## Shapes
 
-Gently rounded rectangles throughout: 0.625rem for cells, fields, steppers and framed cards; 0.75rem for buttons and the segmented track; 0.5rem for menu rows, sidebar items and tooltips; 1rem for sheet tops (all four corners on desktop, where the sheet floats 1.5rem above the bottom). Icon buttons are circles. Seals are small rounded squares (0.375rem, or 22% on stamp-card days) rotated a few degrees off true, like a hand-pressed hanko: -8deg on set seals and the brand mark, and a fixed per-weekday tilt between -2deg and -11deg on stamped days.
-
-Empty reps cells have a 1.5px dashed control edge that turns solid once filled or focused. Icons are one authored SVG set on a 24px grid, 1.75 stroke with round caps and joins (2.25 on the active tab).
+Continuous, gentle rounding with two main radii: 12px for containers (grouped lists, exercise cards, charts, the calendar) and 10px for controls (fields, stepper buttons, reps cells, secondary buttons). The large primary and destructive buttons use 14px, and the top corners of sheets use 14px. Pills (the Start button, the New button) and marks (the done-dot, trained calendar days) are full circles or capsules. There are no sharp corners, no rotated shapes and no decorative borders.
 
 ## Components
 
 ### Buttons
-Tactile, plain and platform-shaped.
-- **Shape:** rounded rectangle (0.75rem), 44px minimum height; pressing scales to 0.97 over 100ms.
-- **Primary:** vermilion with `on-shu` text, 3.375rem tall, 650 weight. One per screen, for "Save workout". Disabled turns to pressed paper with tertiary text.
-- **Secondary:** raised paper, control-edge border, ink text; the border darkens to ink on hover.
-- **Quiet / Text:** transparent with indigo text; text buttons at 1.0625rem for sheet bars (strong variant 650).
-- **Destructive:** danger text on danger wash, 3.25rem tall; a text-only danger variant for in-page delete links.
-- **Start:** ink fill with paper text (inverted), 0.75rem radius, on workout rows.
+- **Shape:** 10px for standard, 14px for the 52px-tall primary and destructive buttons, capsules for Start and New.
+- **Filled (primary):** orange fill, black 17px semibold text, full width. Disabled turns gray fill with tertiary text.
+- **Gray:** a white (or raised gray) cell with deep-orange text, used for Export, Import, Create a workout and Cancel in confirmations.
+- **Plain:** deep-orange text only, for sheet bar actions (Cancel, Save, Done), + Set, Show numbers and Start an empty workout.
+- **Destructive:** a cell with red text, or red plain text for Discard.
+- **States:** on press, scale to 0.97 and fade to 0.8 opacity; on desktop hover, a slight darkening. Under Reduce Motion the scale is dropped.
 
-### Steppers
-`−  [ value unit ]  +`. Square buttons clamp 44–52px on raised paper with a control edge; press scales to 0.94 on pressed paper. The value field is borderless numeral type with the unit in tertiary; focus draws a 2px inset indigo ring on raised paper.
+### Grouped Lists
+- **Style:** a cell-colored container with 12px corners and clipped overflow. Each row is at least 44px tall with 11px × 16px padding. A hairline separator starts 16px in; a gray chevron trails rows that navigate.
+- **Swipe to delete:** drag left to reveal an 88px red Delete action, or fling past 60% of the width to delete straight away. Either way a confirmation sheet follows.
 
-### Reps Cells and the Set Seal (signature)
-Fixed-width tabular cells (clamp 60–76px by 56–68px). Empty: dashed control edge, transparent, last time's reps ghosted as the placeholder in tertiary. Tapping an empty cell fills last time's reps, selected. Focus: solid indigo edge with a 1px indigo ring. Done (reps > 0): solid edge on raised paper, and a 1.375rem vermilion seal carrying the set number presses onto the top-right corner (scale 1.6 to 0.92 to 1, rotate -16 to -7 to -8deg, opacity 0 to 1, 420ms on `cubic-bezier(0.16, 1, 0.3, 1)`). A per-set weight override shows in indigo caption type beneath the cell. "+ Set" is an indigo text control the height of a cell; a new cell springs in (scale 0.6 to 1, flick spring).
-
-### Cards / Containers
-- **Corner Style:** 0.625rem.
-- **Background:** raised paper.
-- **Shadow Strategy:** none (see Elevation & Depth).
-- **Border:** 1px hairline.
-- **Internal Padding:** 0.5rem (stamp card), 1rem (chart cards), 0.75rem by 1rem (banners).
+### Exercise Card (signature)
+A 12px card holding the name in Title type, a done/total count, a "⋯" button for set details, and "Last time" in Subhead with the figures in Label. Below that is a Weight row with the stepper (− value kg +) and a Reps row of cells.
+- **Reps cell:** 60–76 × 56–68px with a 10px corner. Empty, it shows a 1px control edge, with last time's reps as a tertiary hint. Logged, it turns to a gray fill with a 22px orange done-dot carrying the set number, which pops in with a short overshoot.
 
 ### Inputs / Fields
-- **Style:** raised paper, control-edge border, 0.625rem radius, 3rem tall, 1.0625rem text; labels above in 600 0.875rem secondary ink. Selects add a drawn chevron.
-- **Focus:** border turns indigo plus a 1px indigo ring; no glow.
-- **Error:** danger text below the field; error banners use the danger wash with a danger border.
-- **Combobox:** a field with a leading icon and a floating list (control edge, popover shadow, 0.5rem rows, pressed paper on the active row).
+- **Style:** a cell background, 10px corners, a 1px control-edge ring, 44px tall and 17px text. Every text field has a visible 13px header above it.
+- **Focus:** the edge turns orange with a 1px orange ring.
+- **Placeholder:** Tertiary Label, phrased "e.g. Push day" or "e.g. Bench press".
+
+### Steppers
+Square 44–52px buttons with a gray fill and an icon, either side of a typeable numeral. They snap to 2.5 kg or 5 lb steps.
 
 ### Segmented Control
-A pressed-paper track (0.75rem, 0.1875rem inset) with 44px segments; the checked segment lifts to raised paper with ink text and the segment shadow, animating 180ms.
-
-### Lists
-Rows sit on the ground between hairlines, 4rem minimum, 650 1.125rem titles with secondary subtitles and a control-edge chevron. Press fills pressed paper; on hover devices the title underlines in control edge. Swipe left reveals a 5.5rem danger action, with rubber-banding past the edge and momentum projection deciding open or closed.
+A gray track with a 2px inset holding equal segments. The selected segment is a white thumb with a soft shadow (#636366 in dark).
 
 ### Navigation
-Phone: a five-tab bar with 26px icons over 13px-capped labels, tertiary at rest, ink and 2.25 stroke when current. Desktop: the same items as a vertical sidebar list (44px rows, 0.5rem radius, pressed paper for the current item) under a brand line led by a small tilted vermilion seal.
+- **Tab bar:** five icon-over-label tabs on the translucent material. The active tab is deep orange with a heavier stroke; inactive tabs are tertiary gray.
+- **Sidebar (≥ 56rem):** rows with orange icons and 17px labels. The active row has a gray fill and semibold text.
 
 ### Sheets
-Bottom sheets on the ground colour, max 34rem wide, with a control-edge grabber, a three-column bar (cancel / title / action) and a hairline under the head. They open and close on the sheet spring and drag to dismiss with rubber-banding and momentum. Confirmations are sheets with stacked buttons.
+Bottom sheets on a dimmed backdrop with a grabber, a 44px bar with a plain leading action, a centred semibold title and a trailing action, and a grouped-background body. They spring up (damping 0.86, response 0.32 s), can be dragged down to dismiss using velocity projection, and close on Escape or a backdrop tap.
 
-### History Stamp Card (signature)
-A seven-column month grid on a framed card. Weekday initials in label type; days in tertiary; today ringed with a 1px inset control edge; a day with a saved session is filled by a tilted vermilion seal carrying the date, linking to that session.
-
-### Motion
-One spring helper (damping ratio + response, interruptible, velocity-carrying): default 1.0 / 0.35s, sheet 0.86 / 0.32s, flick 0.8 / 0.35s. Colour and border state changes use 160–180ms on `cubic-bezier(0.16, 1, 0.3, 1)`. Under `prefers-reduced-motion` springs jump to their target, sheets fade in over 180ms, and the seal appears without the press.
+### History Calendar
+A month grid in a 12px card, Monday first, with narrow weekday letters in tertiary gray. Trained days are filled orange circles with black numerals that open that workout, and today's date is deep orange and bold.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep vermilion to seals, stamped days, the one primary Save action and the "Best" label (The One Seal Rule).
-- **Do** put white text on light-mode vermilion (#c23a22) and indigo-black text on dark-mode vermilion (#ee6a4c).
-- **Do** divide modules with 1px hairlines and bound controls with the control edge (The Two-Edge Rule).
-- **Do** set every number in tabular numerals and make weight and reps the largest type in an exercise block.
-- **Do** size in rem for Dynamic Type and clamp touch controls (44–52px) and cells (60–76px).
-- **Do** use the shared spring presets for anything that moves under the hand, and honour reduced motion and increased contrast.
-- **Do** name position with a plain guide line ("N of M sets done") under the title.
+- **Do** use an existing iOS pattern before inventing one: grouped lists, sheets, segmented controls, swipe actions, a large title.
+- **Do** keep every tap target at 44px or more, including icon buttons.
+- **Do** put orange fills under black text (9.5:1), and use #c93400 for orange text on light surfaces.
+- **Do** write placeholders as "e.g. …" in Tertiary Label, and never save them.
+- **Do** drive all motion through the shared spring so it can be interrupted, and make it instant under Reduce Motion.
+- **Do** give dark-mode sheets the elevated grays (#1c1c1e background, #2c2c2e cells).
 
 ### Don't:
-- **Don't** use vermilion for destructive actions, errors, headings or selection; use `danger` on `danger-wash`.
-- **Don't** put drop shadows on cards, cells or list rows; only floating layers cast shadows.
-- **Don't** make the session header sticky; keep the Save bar as the one sticky element in the editor.
-- **Don't** add an in-app appearance switch; light and dark follow the system.
-- **Don't** add eyebrows or kickers above titles.
-- **Don't** drift into the category default: a dark dashboard with a neon accent and pill chips.
+- **Don't** add a second accent color, gradients or tinted section backgrounds.
+- **Don't** use iOS's translucent gray for text or placeholders. Use the solid tertiary label, which passes 4.5:1.
+- **Don't** put white text on orange.
+- **Don't** apply blur anywhere except the navigation material.
+- **Don't** use Apple logos, trademarks or copied Apple assets. The style is matched, never the brand.
+- **Don't** bring back the retired Stamp Card details (tilted seals, indigo, vermilion, paper tones).

@@ -51,6 +51,14 @@ export function Sheet({ open, onClose, title, hideTitle, leading, trailing, chil
       })
   }, [open, mounted])
 
+  // Callers pass inline onClose arrows (a new function every render). Read the latest one
+  // through a ref so the effect below runs only when `open` changes — otherwise every
+  // keystroke in the sheet re-ran it and yanked focus back to the dialog.
+  const onCloseRef = useRef(onClose)
+  useLayoutEffect(() => {
+    onCloseRef.current = onClose
+  })
+
   // Focus, scroll lock, inert background, Escape.
   useEffect(() => {
     if (!open) return
@@ -63,7 +71,7 @@ export function Sheet({ open, onClose, title, hideTitle, leading, trailing, chil
     // Focus an explicit target, else the dialog itself (avoids popping the iOS keyboard).
     const first = panel?.querySelector<HTMLElement>('[data-autofocus]') ?? panel
     first?.focus({ preventScroll: true })
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onCloseRef.current()
     document.addEventListener('keydown', onKey)
     return () => {
       root?.removeAttribute('inert')
@@ -71,7 +79,7 @@ export function Sheet({ open, onClose, title, hideTitle, leading, trailing, chil
       document.removeEventListener('keydown', onKey)
       restoreFocus.current?.focus?.({ preventScroll: true })
     }
-  }, [open, onClose])
+  }, [open])
 
   // Drag to dismiss from the grabber / header.
   const drag = useRef<{ id: number; startY: number; startV: number; samples: { y: number; t: number }[] } | null>(null)

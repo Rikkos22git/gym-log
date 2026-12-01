@@ -142,7 +142,7 @@ export function WorkoutsScreen() {
               <input
                 type="text"
                 value={edit.name}
-                placeholder="Push day"
+                placeholder="e.g. Push day"
                 autoCapitalize="words"
                 onChange={(e) => setEdit({ ...edit, name: e.target.value })}
               />
@@ -159,6 +159,7 @@ export function WorkoutsScreen() {
                       type="text"
                       className="routine-item-name"
                       aria-label={`Exercise ${i + 1} name`}
+                      placeholder="e.g. Bench press"
                       value={it.name}
                       onChange={(e) => setItems((items) => items.map((x, j) => (j === i ? { ...x, name: e.target.value } : x)))}
                     />

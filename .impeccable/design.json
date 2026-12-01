@@ -1,793 +1,623 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T00:19:43+00:00",
+  "generatedAt": "2026-12-01T20:46:44.919Z",
   "title": "Design System: Gym Log",
   "extensions": {
     "colorMeta": {
-      "shu": {
+      "accent-orange": {
         "role": "primary",
-        "displayName": "Shu Vermilion",
-        "canonical": "#c23a22",
-        "cssVar": "--shu",
-        "mode": "light",
+        "displayName": "System Orange",
+        "canonical": "oklch(76.5% 0.175 62.6)",
         "tonalRamp": [
-          "oklch(15% 0.087 32)",
-          "oklch(26% 0.112 32)",
-          "oklch(38% 0.138 32)",
-          "oklch(49% 0.164 32)",
-          "oklch(61% 0.164 32)",
-          "oklch(72% 0.138 32)",
-          "oklch(84% 0.112 32)",
-          "oklch(95% 0.087 32)"
+          "#130802",
+          "#3f1c00",
+          "#722f00",
+          "#a84500",
+          "#c87000",
+          "#dca069",
+          "#ebcaae",
+          "#fcebdd"
         ]
       },
-      "shu-dark": {
+      "accent-orange-dark": {
         "role": "primary",
-        "displayName": "Shu Vermilion (dark)",
-        "canonical": "#ee6a4c",
-        "cssVar": "--shu",
-        "mode": "dark",
+        "displayName": "System Orange (dark)",
+        "canonical": "oklch(78.2% 0.171 67.2)",
         "tonalRamp": [
-          "oklch(15% 0.083 34)",
-          "oklch(26% 0.108 34)",
-          "oklch(38% 0.133 34)",
-          "oklch(49% 0.157 34)",
-          "oklch(61% 0.157 34)",
-          "oklch(72% 0.133 34)",
-          "oklch(84% 0.108 34)",
-          "oklch(95% 0.083 34)"
+          "#120902",
+          "#3d1d00",
+          "#6f3200",
+          "#a34a00",
+          "#c37400",
+          "#d8a268",
+          "#e8cbae",
+          "#fbecdd"
         ]
       },
-      "on-shu": {
+      "accent-orange-text": {
         "role": "primary",
-        "displayName": "On Vermilion",
-        "canonical": "#ffffff",
-        "cssVar": "--on-shu",
-        "mode": "light",
+        "displayName": "Deep Orange",
+        "canonical": "oklch(55.2% 0.192 35.3)",
         "tonalRamp": [
-          "oklch(15% 0.000 90)",
-          "oklch(26% 0.000 90)",
-          "oklch(38% 0.000 90)",
-          "oklch(49% 0.000 90)",
-          "oklch(61% 0.000 90)",
-          "oklch(72% 0.000 90)",
-          "oklch(84% 0.000 90)",
-          "oklch(95% 0.000 90)"
+          "#150704",
+          "#461306",
+          "#7f1b00",
+          "#ba2300",
+          "#db5b3b",
+          "#eb947d",
+          "#f4c4b8",
+          "#ffe8e2"
         ]
       },
-      "on-shu-dark": {
-        "role": "primary",
-        "displayName": "On Vermilion (dark)",
-        "canonical": "#10141c",
-        "cssVar": "--on-shu",
-        "mode": "dark",
-        "tonalRamp": [
-          "oklch(15% 0.009 264)",
-          "oklch(26% 0.011 264)",
-          "oklch(38% 0.014 264)",
-          "oklch(49% 0.016 264)",
-          "oklch(61% 0.016 264)",
-          "oklch(72% 0.014 264)",
-          "oklch(84% 0.011 264)",
-          "oklch(95% 0.009 264)"
-        ]
-      },
-      "indigo": {
-        "role": "secondary",
-        "displayName": "Sumi Indigo",
-        "canonical": "#2c3b57",
-        "cssVar": "--indigo",
-        "mode": "light",
-        "tonalRamp": [
-          "oklch(15% 0.026 262)",
-          "oklch(26% 0.034 262)",
-          "oklch(38% 0.041 262)",
-          "oklch(49% 0.049 262)",
-          "oklch(61% 0.049 262)",
-          "oklch(72% 0.041 262)",
-          "oklch(84% 0.034 262)",
-          "oklch(95% 0.026 262)"
-        ]
-      },
-      "indigo-dark": {
-        "role": "secondary",
-        "displayName": "Sumi Indigo (dark)",
-        "canonical": "#a9bbdf",
-        "cssVar": "--indigo",
-        "mode": "dark",
-        "tonalRamp": [
-          "oklch(15% 0.027 264)",
-          "oklch(26% 0.035 264)",
-          "oklch(38% 0.043 264)",
-          "oklch(49% 0.051 264)",
-          "oklch(61% 0.051 264)",
-          "oklch(72% 0.043 264)",
-          "oklch(84% 0.035 264)",
-          "oklch(95% 0.027 264)"
-        ]
-      },
-      "sumi-ink": {
+      "on-accent": {
         "role": "neutral",
-        "displayName": "Sumi Ink",
-        "canonical": "#1c1f26",
-        "cssVar": "--ink",
-        "mode": "light",
+        "displayName": "On Orange",
+        "canonical": "oklch(0.0% 0.000 0.0)",
         "tonalRamp": [
-          "oklch(15% 0.007 267)",
-          "oklch(26% 0.009 267)",
-          "oklch(38% 0.011 267)",
-          "oklch(49% 0.013 267)",
-          "oklch(61% 0.013 267)",
-          "oklch(72% 0.011 267)",
-          "oklch(84% 0.009 267)",
-          "oklch(95% 0.007 267)"
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
         ]
       },
-      "paper-ink-dark": {
+      "grouped-background": {
         "role": "neutral",
-        "displayName": "Paper Ink",
-        "canonical": "#eceae4",
-        "cssVar": "--ink",
-        "mode": "dark",
+        "displayName": "Grouped Background",
+        "canonical": "oklch(96.3% 0.007 286.3)",
         "tonalRamp": [
-          "oklch(15% 0.004 91)",
-          "oklch(26% 0.005 91)",
-          "oklch(38% 0.006 91)",
-          "oklch(49% 0.008 91)",
-          "oklch(61% 0.008 91)",
-          "oklch(72% 0.006 91)",
-          "oklch(84% 0.005 91)",
-          "oklch(95% 0.004 91)"
+          "#0b0b0c",
+          "#262628",
+          "#454547",
+          "#66666a",
+          "#89898d",
+          "#adadb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "ink-secondary": {
+      "grouped-background-dark": {
         "role": "neutral",
-        "displayName": "Ink Secondary",
-        "canonical": "#464b55",
-        "cssVar": "--text-2",
-        "mode": "light",
+        "displayName": "Grouped Background (dark)",
+        "canonical": "oklch(0.0% 0.000 0.0)",
         "tonalRamp": [
-          "oklch(15% 0.009 264)",
-          "oklch(26% 0.011 264)",
-          "oklch(38% 0.014 264)",
-          "oklch(49% 0.017 264)",
-          "oklch(61% 0.017 264)",
-          "oklch(72% 0.014 264)",
-          "oklch(84% 0.011 264)",
-          "oklch(95% 0.009 264)"
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
         ]
       },
-      "ink-secondary-dark": {
+      "cell": {
         "role": "neutral",
-        "displayName": "Ink Secondary (dark)",
-        "canonical": "#c2c5cc",
-        "cssVar": "--text-2",
-        "mode": "dark",
+        "displayName": "Cell",
+        "canonical": "oklch(100.0% 0.000 89.9)",
         "tonalRamp": [
-          "oklch(15% 0.005 267)",
-          "oklch(26% 0.007 267)",
-          "oklch(38% 0.008 267)",
-          "oklch(49% 0.010 267)",
-          "oklch(61% 0.010 267)",
-          "oklch(72% 0.008 267)",
-          "oklch(84% 0.007 267)",
-          "oklch(95% 0.005 267)"
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
         ]
       },
-      "ink-tertiary": {
+      "cell-dark": {
         "role": "neutral",
-        "displayName": "Ink Tertiary",
-        "canonical": "#5f6470",
-        "cssVar": "--text-3",
-        "mode": "light",
+        "displayName": "Cell (dark)",
+        "canonical": "oklch(22.7% 0.004 286.1)",
         "tonalRamp": [
-          "oklch(15% 0.010 268)",
-          "oklch(26% 0.013 268)",
-          "oklch(38% 0.016 268)",
-          "oklch(49% 0.019 268)",
-          "oklch(61% 0.019 268)",
-          "oklch(72% 0.016 268)",
-          "oklch(84% 0.013 268)",
-          "oklch(95% 0.010 268)"
+          "#0b0b0b",
+          "#262627",
+          "#454546",
+          "#666668",
+          "#89898b",
+          "#aeaeaf",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "ink-tertiary-dark": {
+      "cell-elevated-dark": {
         "role": "neutral",
-        "displayName": "Ink Tertiary (dark)",
-        "canonical": "#9aa0ab",
-        "cssVar": "--text-3",
-        "mode": "dark",
+        "displayName": "Elevated Cell (dark sheets)",
+        "canonical": "oklch(29.4% 0.004 286.2)",
         "tonalRamp": [
-          "oklch(15% 0.009 263)",
-          "oklch(26% 0.011 263)",
-          "oklch(38% 0.014 263)",
-          "oklch(49% 0.016 263)",
-          "oklch(61% 0.016 263)",
-          "oklch(72% 0.014 263)",
-          "oklch(84% 0.011 263)",
-          "oklch(95% 0.009 263)"
+          "#0b0b0b",
+          "#262627",
+          "#454546",
+          "#666668",
+          "#89898b",
+          "#aeaeaf",
+          "#d1d1d1",
+          "#eeeeef"
         ]
       },
-      "cool-paper": {
+      "fill": {
         "role": "neutral",
-        "displayName": "Cool Paper",
-        "canonical": "#f2f2ee",
-        "cssVar": "--bg",
-        "mode": "light",
+        "displayName": "Fill",
+        "canonical": "oklch(93.5% 0.007 286.3)",
         "tonalRamp": [
-          "oklch(15% 0.003 106)",
-          "oklch(26% 0.003 106)",
-          "oklch(38% 0.004 106)",
-          "oklch(49% 0.005 106)",
-          "oklch(61% 0.005 106)",
-          "oklch(72% 0.004 106)",
-          "oklch(84% 0.003 106)",
-          "oklch(95% 0.003 106)"
+          "#0b0b0c",
+          "#262628",
+          "#454548",
+          "#66666a",
+          "#89898d",
+          "#adadb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "indigo-black": {
+      "fill-dark": {
         "role": "neutral",
-        "displayName": "Indigo-Black",
-        "canonical": "#10141c",
-        "cssVar": "--bg",
-        "mode": "dark",
+        "displayName": "Fill (dark)",
+        "canonical": "oklch(29.4% 0.004 286.2)",
         "tonalRamp": [
-          "oklch(15% 0.009 264)",
-          "oklch(26% 0.011 264)",
-          "oklch(38% 0.014 264)",
-          "oklch(49% 0.016 264)",
-          "oklch(61% 0.016 264)",
-          "oklch(72% 0.014 264)",
-          "oklch(84% 0.011 264)",
-          "oklch(95% 0.009 264)"
+          "#0b0b0b",
+          "#262627",
+          "#454546",
+          "#666668",
+          "#89898b",
+          "#aeaeaf",
+          "#d1d1d1",
+          "#eeeeef"
         ]
       },
-      "paper-raised": {
+      "label": {
         "role": "neutral",
-        "displayName": "Paper Raised",
-        "canonical": "#fafaf7",
-        "cssVar": "--surface",
-        "mode": "light",
+        "displayName": "Label",
+        "canonical": "oklch(0.0% 0.000 0.0)",
         "tonalRamp": [
-          "oklch(15% 0.002 106)",
-          "oklch(26% 0.003 106)",
-          "oklch(38% 0.003 106)",
-          "oklch(49% 0.004 106)",
-          "oklch(61% 0.004 106)",
-          "oklch(72% 0.003 106)",
-          "oklch(84% 0.003 106)",
-          "oklch(95% 0.002 106)"
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
         ]
       },
-      "indigo-raised-dark": {
+      "label-dark": {
         "role": "neutral",
-        "displayName": "Indigo Raised",
-        "canonical": "#182030",
-        "cssVar": "--surface",
-        "mode": "dark",
+        "displayName": "Label (dark)",
+        "canonical": "oklch(100.0% 0.000 89.9)",
         "tonalRamp": [
-          "oklch(15% 0.016 264)",
-          "oklch(26% 0.021 264)",
-          "oklch(38% 0.026 264)",
-          "oklch(49% 0.031 264)",
-          "oklch(61% 0.031 264)",
-          "oklch(72% 0.026 264)",
-          "oklch(84% 0.021 264)",
-          "oklch(95% 0.016 264)"
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
         ]
       },
-      "paper-pressed": {
+      "secondary-label": {
         "role": "neutral",
-        "displayName": "Paper Pressed",
-        "canonical": "#e9e9e3",
-        "cssVar": "--surface-2",
-        "mode": "light",
+        "displayName": "Secondary Label",
+        "canonical": "oklch(40.3% 0.008 286.0)",
         "tonalRamp": [
-          "oklch(15% 0.004 107)",
-          "oklch(26% 0.005 107)",
-          "oklch(38% 0.006 107)",
-          "oklch(49% 0.007 107)",
-          "oklch(61% 0.007 107)",
-          "oklch(72% 0.006 107)",
-          "oklch(84% 0.005 107)",
-          "oklch(95% 0.004 107)"
+          "#0b0b0c",
+          "#262628",
+          "#454548",
+          "#65656b",
+          "#88898d",
+          "#adadb1",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "indigo-pressed-dark": {
+      "secondary-label-dark": {
         "role": "neutral",
-        "displayName": "Indigo Pressed",
-        "canonical": "#1f2839",
-        "cssVar": "--surface-2",
-        "mode": "dark",
+        "displayName": "Secondary Label (dark)",
+        "canonical": "oklch(86.2% 0.007 286.3)",
         "tonalRamp": [
-          "oklch(15% 0.017 263)",
-          "oklch(26% 0.022 263)",
-          "oklch(38% 0.027 263)",
-          "oklch(49% 0.032 263)",
-          "oklch(61% 0.032 263)",
-          "oklch(72% 0.027 263)",
-          "oklch(84% 0.022 263)",
-          "oklch(95% 0.017 263)"
+          "#0b0b0c",
+          "#262628",
+          "#454548",
+          "#66656a",
+          "#89898d",
+          "#adadb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "hairline": {
+      "tertiary-label": {
         "role": "neutral",
-        "displayName": "Hairline",
-        "canonical": "#d8d8d0",
-        "cssVar": "--rule",
-        "mode": "light",
+        "displayName": "Tertiary Label",
+        "canonical": "oklch(53.3% 0.006 286.2)",
         "tonalRamp": [
-          "oklch(15% 0.005 107)",
-          "oklch(26% 0.007 107)",
-          "oklch(38% 0.008 107)",
-          "oklch(49% 0.010 107)",
-          "oklch(61% 0.010 107)",
-          "oklch(72% 0.008 107)",
-          "oklch(84% 0.007 107)",
-          "oklch(95% 0.005 107)"
+          "#0b0b0b",
+          "#262628",
+          "#454547",
+          "#666669",
+          "#89898c",
+          "#aeaeb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "hairline-dark": {
+      "tertiary-label-dark": {
         "role": "neutral",
-        "displayName": "Hairline (dark)",
-        "canonical": "#283143",
-        "cssVar": "--rule",
-        "mode": "dark",
+        "displayName": "Tertiary Label (dark)",
+        "canonical": "oklch(68.2% 0.010 286.1)",
         "tonalRamp": [
-          "oklch(15% 0.017 264)",
-          "oklch(26% 0.022 264)",
-          "oklch(38% 0.027 264)",
-          "oklch(49% 0.032 264)",
-          "oklch(61% 0.032 264)",
-          "oklch(72% 0.027 264)",
-          "oklch(84% 0.022 264)",
-          "oklch(95% 0.017 264)"
+          "#0b0b0c",
+          "#262628",
+          "#444449",
+          "#65656c",
+          "#88888e",
+          "#adadb1",
+          "#d1d1d3",
+          "#eeeeef"
+        ]
+      },
+      "separator": {
+        "role": "neutral",
+        "displayName": "Separator",
+        "canonical": "oklch(82.7% 0.003 286.3)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262627",
+          "#454546",
+          "#666668",
+          "#89898a",
+          "#aeaeaf",
+          "#d1d1d1",
+          "#eeeeef"
+        ]
+      },
+      "separator-dark": {
+        "role": "neutral",
+        "displayName": "Separator (dark)",
+        "canonical": "oklch(34.1% 0.003 286.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262627",
+          "#454546",
+          "#666668",
+          "#89898b",
+          "#aeaeaf",
+          "#d1d1d1",
+          "#eeeeef"
         ]
       },
       "control-edge": {
         "role": "neutral",
         "displayName": "Control Edge",
-        "canonical": "#8c8c84",
-        "cssVar": "--rule-strong",
-        "mode": "light",
+        "canonical": "oklch(64.8% 0.007 286.2)",
         "tonalRamp": [
-          "oklch(15% 0.006 107)",
-          "oklch(26% 0.007 107)",
-          "oklch(38% 0.009 107)",
-          "oklch(49% 0.011 107)",
-          "oklch(61% 0.011 107)",
-          "oklch(72% 0.009 107)",
-          "oklch(84% 0.007 107)",
-          "oklch(95% 0.006 107)"
+          "#0b0b0c",
+          "#262628",
+          "#454548",
+          "#65656a",
+          "#89898d",
+          "#adadb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
       "control-edge-dark": {
         "role": "neutral",
         "displayName": "Control Edge (dark)",
-        "canonical": "#5f6c85",
-        "cssVar": "--rule-strong",
-        "mode": "dark",
+        "canonical": "oklch(53.3% 0.006 286.2)",
         "tonalRamp": [
-          "oklch(15% 0.021 263)",
-          "oklch(26% 0.027 263)",
-          "oklch(38% 0.033 263)",
-          "oklch(49% 0.039 263)",
-          "oklch(61% 0.039 263)",
-          "oklch(72% 0.033 263)",
-          "oklch(84% 0.027 263)",
-          "oklch(95% 0.021 263)"
+          "#0b0b0b",
+          "#262628",
+          "#454547",
+          "#666669",
+          "#89898c",
+          "#aeaeb0",
+          "#d1d1d2",
+          "#eeeeef"
         ]
       },
-      "danger": {
+      "destructive": {
         "role": "error",
-        "displayName": "Danger",
-        "canonical": "#a32116",
-        "cssVar": "--danger",
-        "mode": "light",
+        "displayName": "Destructive Red",
+        "canonical": "oklch(55.3% 0.225 27.3)",
         "tonalRamp": [
-          "oklch(15% 0.082 30)",
-          "oklch(26% 0.107 30)",
-          "oklch(38% 0.131 30)",
-          "oklch(49% 0.155 30)",
-          "oklch(61% 0.155 30)",
-          "oklch(72% 0.131 30)",
-          "oklch(84% 0.107 30)",
-          "oklch(95% 0.082 30)"
+          "#170504",
+          "#4b0a09",
+          "#880005",
+          "#c70000",
+          "#e84941",
+          "#f58c80",
+          "#fbc1b9",
+          "#ffe7e2"
         ]
       },
-      "danger-dark": {
+      "destructive-dark": {
         "role": "error",
-        "displayName": "Danger (dark)",
-        "canonical": "#ff8a78",
-        "cssVar": "--danger",
-        "mode": "dark",
+        "displayName": "Destructive Red (dark)",
+        "canonical": "oklch(70.7% 0.185 25.9)",
         "tonalRamp": [
-          "oklch(15% 0.071 30)",
-          "oklch(26% 0.092 30)",
-          "oklch(38% 0.114 30)",
-          "oklch(49% 0.135 30)",
-          "oklch(61% 0.135 30)",
-          "oklch(72% 0.114 30)",
-          "oklch(84% 0.092 30)",
-          "oklch(95% 0.071 30)"
+          "#150706",
+          "#451311",
+          "#7d1a1b",
+          "#b92326",
+          "#da5a53",
+          "#ea938b",
+          "#f4c4be",
+          "#ffe8e5"
         ]
       },
-      "danger-wash": {
+      "destructive-tint": {
         "role": "error",
-        "displayName": "Danger Wash",
-        "canonical": "#f6e3df",
-        "cssVar": "--danger-bg",
-        "mode": "light",
+        "displayName": "Destructive Tint",
+        "canonical": "oklch(94.8% 0.023 17.6)",
         "tonalRamp": [
-          "oklch(15% 0.011 32)",
-          "oklch(26% 0.014 32)",
-          "oklch(38% 0.017 32)",
-          "oklch(49% 0.020 32)",
-          "oklch(61% 0.020 32)",
-          "oklch(72% 0.017 32)",
-          "oklch(84% 0.014 32)",
-          "oklch(95% 0.011 32)"
+          "#0d0b0b",
+          "#2b2525",
+          "#4e4242",
+          "#736161",
+          "#958585",
+          "#b6abab",
+          "#d5cfcf",
+          "#f1eded"
         ]
       },
-      "danger-wash-dark": {
+      "destructive-tint-dark": {
         "role": "error",
-        "displayName": "Danger Wash (dark)",
-        "canonical": "#3a1f1d",
-        "cssVar": "--danger-bg",
-        "mode": "dark",
+        "displayName": "Destructive Tint (dark)",
+        "canonical": "oklch(26.6% 0.052 21.2)",
         "tonalRamp": [
-          "oklch(15% 0.021 25)",
-          "oklch(26% 0.027 25)",
-          "oklch(38% 0.033 25)",
-          "oklch(49% 0.039 25)",
-          "oklch(61% 0.039 25)",
-          "oklch(72% 0.033 25)",
-          "oklch(84% 0.027 25)",
-          "oklch(95% 0.021 25)"
-        ]
-      },
-      "chart-grid": {
-        "role": "neutral",
-        "displayName": "Chart Grid",
-        "canonical": "#e0e0d8",
-        "cssVar": "--chart-grid",
-        "mode": "light",
-        "tonalRamp": [
-          "oklch(15% 0.005 107)",
-          "oklch(26% 0.007 107)",
-          "oklch(38% 0.008 107)",
-          "oklch(49% 0.010 107)",
-          "oklch(61% 0.010 107)",
-          "oklch(72% 0.008 107)",
-          "oklch(84% 0.007 107)",
-          "oklch(95% 0.005 107)"
-        ]
-      },
-      "chart-grid-dark": {
-        "role": "neutral",
-        "displayName": "Chart Grid (dark)",
-        "canonical": "#232c3d",
-        "cssVar": "--chart-grid",
-        "mode": "dark",
-        "tonalRamp": [
-          "oklch(15% 0.017 263)",
-          "oklch(26% 0.021 263)",
-          "oklch(38% 0.026 263)",
-          "oklch(49% 0.031 263)",
-          "oklch(61% 0.031 263)",
-          "oklch(72% 0.026 263)",
-          "oklch(84% 0.021 263)",
-          "oklch(95% 0.017 263)"
-        ]
-      },
-      "chart-axis": {
-        "role": "neutral",
-        "displayName": "Chart Axis",
-        "canonical": "#b9b9af",
-        "cssVar": "--chart-axis",
-        "mode": "light",
-        "tonalRamp": [
-          "oklch(15% 0.007 107)",
-          "oklch(26% 0.009 107)",
-          "oklch(38% 0.011 107)",
-          "oklch(49% 0.013 107)",
-          "oklch(61% 0.013 107)",
-          "oklch(72% 0.011 107)",
-          "oklch(84% 0.009 107)",
-          "oklch(95% 0.007 107)"
-        ]
-      },
-      "chart-axis-dark": {
-        "role": "neutral",
-        "displayName": "Chart Axis (dark)",
-        "canonical": "#3d485d",
-        "cssVar": "--chart-axis",
-        "mode": "dark",
-        "tonalRamp": [
-          "oklch(15% 0.019 263)",
-          "oklch(26% 0.024 263)",
-          "oklch(38% 0.030 263)",
-          "oklch(49% 0.036 263)",
-          "oklch(61% 0.036 263)",
-          "oklch(72% 0.030 263)",
-          "oklch(84% 0.024 263)",
-          "oklch(95% 0.019 263)"
+          "#0e0a0a",
+          "#312222",
+          "#583d3c",
+          "#825a59",
+          "#a37f7d",
+          "#c0a7a6",
+          "#dbcdcc",
+          "#f4ecec"
         ]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Screen titles and the workout name."
-      },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Exercise names in the session editor."
-      },
-      "numeral": {
-        "displayName": "Numeral",
-        "purpose": "Weight and reps; the largest marks in an exercise block. Compact steppers use 1.25rem."
+      "large-title": {
+        "displayName": "Large Title",
+        "purpose": "One per screen: the screen name, or the workout name while logging."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "List row titles, group, sheet and chart titles, the Save button."
+        "purpose": "Exercise names in the session editor and empty-state headlines."
+      },
+      "section-header": {
+        "displayName": "Section Header",
+        "purpose": "Month headers in History and section headers in Settings (iOS prominent header)."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Base text; follows iOS Dynamic Type via font: -apple-system-body."
+        "purpose": "List titles, fields, buttons and sheet titles."
       },
-      "body-secondary": {
-        "displayName": "Body Secondary",
-        "purpose": "Subtitles, Last time line, list subtitles, date field, units."
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Weights and reps: the heaviest text inside an exercise card."
       },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Row labels, chart subtitles, table headers, swipe action."
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "List subtitles, \"Last time …\" and progress counts."
       },
-      "caption": {
-        "displayName": "Caption",
-        "purpose": "Set number in the seal (750), per-set weight override, weekday."
+      "footnote": {
+        "displayName": "Footnote",
+        "purpose": "Field headers, hints, metadata and row labels."
       },
       "tab-label": {
         "displayName": "Tab Label",
-        "purpose": "Tab bar labels, capped at 13px; 650 when current."
+        "purpose": "Labels under tab bar icons, capped at 13px."
       }
     },
     "shadows": [
       {
-        "name": "sheet-lift",
-        "value": "0 -8px 32px rgba(16, 20, 28, 0.18)",
-        "purpose": "Bottom sheets over the scrim."
+        "name": "cell-hairline",
+        "value": "0 1px 2px rgba(0, 0, 0, 0.06)",
+        "purpose": "Light mode only: lifts cells off the grouped background. None in dark mode."
+      },
+      {
+        "name": "sheet",
+        "value": "0 -4px 30px rgba(0, 0, 0, 0.16)",
+        "purpose": "Bottom sheets above the dimmed backdrop."
       },
       {
         "name": "popover",
-        "value": "0 8px 24px rgba(16, 20, 28, 0.14)",
-        "purpose": "Combobox suggestion list."
+        "value": "0 0 0 0.5px var(--separator), 0 10px 30px rgba(0, 0, 0, 0.16)",
+        "purpose": "Exercise suggestions dropdown; chart tooltips use 0 6px 20px."
       },
       {
-        "name": "tooltip",
-        "value": "0 4px 16px rgba(16, 20, 28, 0.14)",
-        "purpose": "Chart tooltips."
-      },
-      {
-        "name": "segment-lift",
-        "value": "0 1px 3px rgba(16, 20, 28, 0.12)",
-        "purpose": "Selected segment of a segmented control."
-      },
-      {
-        "name": "seal-knockout",
-        "value": "0 0 0 2px var(--bg)",
-        "purpose": "Ground-coloured ring separating a set seal from the cell edge."
+        "name": "segment-thumb",
+        "value": "0 3px 8px rgba(0, 0, 0, 0.12), 0 0 0 0.5px rgba(0, 0, 0, 0.04)",
+        "purpose": "Selected segment of the segmented control."
       }
     ],
     "motion": [
       {
         "name": "spring-default",
         "value": "damping 1.0, response 0.35s",
-        "purpose": "General interruptible spring (src/lib/spring.ts); closing sheets, swipe-row close."
+        "purpose": "Critically damped settle: swipe rows returning, sheets closing without a fling."
       },
       {
         "name": "spring-sheet",
         "value": "damping 0.86, response 0.32s",
-        "purpose": "Sheet open and flick-dismiss."
+        "purpose": "Sheets opening and flung closed, with release-velocity handoff."
       },
       {
         "name": "spring-flick",
         "value": "damping 0.8, response 0.35s",
-        "purpose": "Swipe-row settle after a flick; new set cell springs in (scale 0.6 to 1)."
-      },
-      {
-        "name": "seal-press",
-        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1); scale 1.6 -> 0.92 -> 1, rotate -16deg -> -7deg -> -8deg, opacity 0 -> 1",
-        "purpose": "Signature moment when a set cell is filled."
+        "purpose": "Momentum moves: swipe-row snaps, new sets and exercises springing in."
       },
       {
         "name": "ease-out",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Colour and border state changes, 160-180ms."
+        "purpose": "Short CSS state transitions (fields, segments) and the done-dot pop (360ms keyframe with a 1.12 overshoot)."
       },
       {
         "name": "press",
-        "value": "transform 100ms ease-out; scale 0.97 (buttons), 0.94 (stepper)",
-        "purpose": "Press feedback."
-      },
-      {
-        "name": "reduced-motion",
-        "value": "prefers-reduced-motion: reduce",
-        "purpose": "Springs jump to target, sheets fade in 180ms, seal appears without the press."
+        "value": "scale(0.97) + opacity 0.8, 120ms ease-out",
+        "purpose": "Button press feedback; scale dropped under Reduce Motion."
       }
     ],
     "breakpoints": [
       {
+        "name": "phone",
+        "value": "375px",
+        "purpose": "Design baseline; tab bar at the bottom."
+      },
+      {
         "name": "set-line",
         "value": "30rem",
-        "purpose": "Set detail rows put the set number inline."
+        "purpose": "Set rows in the detail sheet go single-line."
       },
       {
         "name": "desktop",
         "value": "56rem",
-        "purpose": "Tab bar becomes a 15rem sidebar; one centred 48rem column; History stamp card beside the list; charts in two columns."
+        "purpose": "Tab bar becomes a 16rem sidebar; 50rem content column; side-by-side calendar and charts."
       }
     ],
     "environment": {
-      "appearance": "Light/dark follow prefers-color-scheme; no in-app switch.",
-      "contrast": "prefers-contrast: more sets secondary and tertiary text to ink and hairlines to control edge.",
-      "transparency": "prefers-reduced-transparency: reduce makes the tab bar solid.",
-      "dynamicType": "html uses font: -apple-system-body; sizes are rem; touch controls and cells clamp."
-    },
-    "translucency": [
-      {
-        "name": "bar",
-        "value": "rgba(242, 242, 238, 0.86) / dark rgba(16, 20, 28, 0.84) with backdrop-filter: blur(20px) saturate(160%)",
-        "purpose": "Phone tab bar."
+      "colorScheme": "light dark (follows the system; no in-app switch)",
+      "dynamicType": "Root font is -apple-system-body, so rem sizes follow the iPhone text-size setting; number controls clamp between 44px and 52px.",
+      "safeAreas": "viewport-fit=cover; env(safe-area-inset-*) on the main padding and the tab bar.",
+      "themeColor": {
+        "light": "#f2f2f7",
+        "dark": "#000000"
       },
-      {
-        "name": "scrim",
-        "value": "rgba(16, 20, 28, 0.36) / dark rgba(0, 0, 0, 0.55)",
-        "purpose": "Sheet backdrop."
-      }
-    ]
+      "reducedMotion": "Springs jump to their target; sheets cross-fade; the done-dot pop and press scaling are removed.",
+      "increasedContrast": "Secondary and tertiary labels become Label; separators and chevrons become Control Edge."
+    },
+    "translucency": {
+      "surfaces": [
+        "tab bar",
+        "desktop sidebar"
+      ],
+      "material": "blur(20px) saturate(180%) over rgba(249,249,249,0.78) light / rgba(22,22,23,0.8) dark",
+      "reducedTransparency": "Solid cell color, no blur."
+    }
   },
   "components": [
     {
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The one vermilion action per screen: Save workout.",
+      "description": "The one filled action on a screen: Save workout, Save changes.",
       "html": "<button class=\"ds-btn-primary\">Save workout</button>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:3.375rem;padding:0 1.125rem;border:1px solid transparent;border-radius:0.75rem;background:var(--shu,#c23a22);color:var(--on-shu,#fff);font:650 1.125rem/1.2 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;cursor:pointer;transition:transform 100ms ease-out}.ds-btn-primary:active{transform:scale(0.97)}.ds-btn-primary:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:2px}.ds-btn-primary:disabled{background:var(--surface-2,#e9e9e3);color:var(--text-3,#5f6470)}"
+      "css": ".ds-btn-primary { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 0 18px; border: 0; border-radius: 14px; background: #ff9500; color: #000; font-size: 17px; font-weight: 600; cursor: pointer; transition: transform 120ms ease-out, opacity 120ms ease-out; } .ds-btn-primary:hover { filter: brightness(0.96); } .ds-btn-primary:active { transform: scale(0.97); opacity: 0.8; } .ds-btn-primary:focus-visible { outline: 2px solid #c93400; outline-offset: 2px; } .ds-btn-primary:disabled { background: #e9e9ee; color: #6c6c70; cursor: not-allowed; }"
     },
     {
-      "name": "Secondary Button",
+      "name": "Gray Button",
       "kind": "button",
-      "refersTo": "button-secondary",
-      "description": "Raised paper with a control edge for ordinary actions.",
-      "html": "<button class=\"ds-btn-secondary\">Add exercise</button>",
-      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.125rem;border:1px solid var(--rule-strong,#8c8c84);border-radius:0.75rem;background:var(--surface,#fafaf7);color:var(--ink,#1c1f26);font:600 1rem/1.2 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;cursor:pointer;transition:transform 100ms ease-out}.ds-btn-secondary:hover{border-color:var(--ink,#1c1f26)}.ds-btn-secondary:active{transform:scale(0.97)}.ds-btn-secondary:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:2px}"
+      "refersTo": "button-gray",
+      "description": "Secondary actions on the grouped background: Export backup, Create a workout.",
+      "html": "<button class=\"ds-btn-gray\">Export backup</button>",
+      "css": ".ds-btn-gray { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: #fff; color: #c93400; font-size: 17px; font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,0.06); cursor: pointer; transition: transform 120ms ease-out, opacity 120ms ease-out; } .ds-btn-gray:hover { filter: brightness(0.96); } .ds-btn-gray:active { transform: scale(0.97); opacity: 0.8; } .ds-btn-gray:focus-visible { outline: 2px solid #c93400; outline-offset: 2px; }"
     },
     {
-      "name": "Destructive Button",
-      "kind": "button",
-      "refersTo": "button-destructive",
-      "description": "Danger on danger wash; never vermilion.",
-      "html": "<button class=\"ds-btn-danger\">Delete session</button>",
-      "css": ".ds-btn-danger{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.125rem;border:0;border-radius:0.75rem;background:var(--danger-bg,#f6e3df);color:var(--danger,#a32116);font:600 1.0625rem/1.2 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;cursor:pointer;transition:transform 100ms ease-out}.ds-btn-danger:active{transform:scale(0.97)}.ds-btn-danger:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:2px}"
+      "name": "Grouped List",
+      "kind": "card",
+      "refersTo": "grouped-list",
+      "description": "Inset grouped rows with hairline separators inset 16px and a trailing chevron.",
+      "html": "<ul class=\"ds-list\"><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-main\"><span class=\"ds-row-title\">Upper Body Strength</span><span class=\"ds-row-sub\">Incline dumbbell press ×3, Overhead press ×3</span></span><svg class=\"ds-chev\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></a></li><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-main\"><span class=\"ds-row-title\">Pull day</span><span class=\"ds-row-sub\">Lat pulldown ×3</span></span><svg class=\"ds-chev\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></a></li></ul>",
+      "css": ".ds-list { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; list-style: none; margin: 0; padding: 0; border-radius: 12px; background: #fff; overflow: hidden; box-shadow: 0 1px 2px rgba(0,0,0,0.06); } .ds-list li { position: relative; } .ds-list li + li::before { content: ''; position: absolute; top: 0; left: 16px; right: 0; border-top: 0.5px solid #c6c6c8; } .ds-row { display: flex; align-items: center; gap: 14px; min-height: 44px; padding: 11px 16px; color: #000; text-decoration: none; transition: background-color 200ms ease-out; } .ds-row:hover { background: #f4f4f7; } .ds-row:active { background: #e9e9ee; transition: none; } .ds-row:focus-visible { outline: 2px solid #c93400; outline-offset: -2px; } .ds-row-main { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; } .ds-row-title { font-size: 17px; font-weight: 600; } .ds-row-sub { font-size: 15px; color: #48484d; } .ds-chev { color: #c4c4c7; flex: none; }"
     },
     {
-      "name": "Weight Stepper",
+      "name": "Exercise Card",
       "kind": "custom",
-      "refersTo": "stepper-button",
-      "description": "Minus / numeral value with unit / plus; 44-52px square buttons.",
-      "html": "<div class=\"ds-stepper\"><button class=\"ds-step\" aria-label=\"Decrease\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/></svg></button><label class=\"ds-step-value\"><input value=\"60\" inputmode=\"decimal\" aria-label=\"Weight\"><span>kg</span></label><button class=\"ds-step\" aria-label=\"Increase\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></button></div>",
-      "css": ".ds-stepper{display:inline-flex;align-items:center;gap:0.375rem;font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-step{display:grid;place-items:center;width:clamp(44px,2.75rem,52px);height:clamp(44px,2.75rem,52px);border:1px solid var(--rule-strong,#8c8c84);border-radius:0.625rem;background:var(--surface,#fafaf7);color:var(--ink,#1c1f26);cursor:pointer}.ds-step:active{background:var(--surface-2,#e9e9e3);transform:scale(0.94)}.ds-step:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:2px}.ds-step-value{display:flex;align-items:baseline;justify-content:center;gap:0.25rem;min-width:min(6.25rem,120px);height:clamp(44px,2.75rem,52px);border-radius:0.625rem}.ds-step-value:focus-within{background:var(--surface,#fafaf7);box-shadow:inset 0 0 0 2px var(--focus,#2c3b57)}.ds-step-value input{width:4.25ch;border:0;background:none;text-align:right;font:700 min(1.625rem,34px)/1 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#1c1f26);outline:none;align-self:center}.ds-step-value span{color:var(--text-3,#5f6470);font-size:0.9375rem;font-weight:500}"
-    },
-    {
-      "name": "Reps Cells with Seal",
-      "kind": "custom",
-      "refersTo": "reps-cell",
-      "description": "Signature: dashed empty cells ghosting last time; a done cell gets a tilted vermilion seal with the set number.",
-      "html": "<div class=\"ds-cells\"><div class=\"ds-cell ds-done\"><input value=\"8\" aria-label=\"Set 1 reps\"><span class=\"ds-seal\">1</span></div><div class=\"ds-cell ds-done\"><input value=\"8\" aria-label=\"Set 2 reps\"><span class=\"ds-seal\">2</span></div><div class=\"ds-cell\"><input placeholder=\"7\" aria-label=\"Set 3 reps, last time 7\"></div></div>",
-      "css": ".ds-cells{display:flex;flex-wrap:wrap;gap:0.625rem;padding-top:0.5rem;font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-cell{position:relative;width:clamp(60px,3.75rem,76px);height:clamp(56px,3.5rem,68px)}.ds-cell input{width:100%;height:100%;border:1.5px dashed var(--rule-strong,#8c8c84);border-radius:0.625rem;background:transparent;text-align:center;font:700 min(1.625rem,34px)/1 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#1c1f26);outline:none;transition:border-color 160ms cubic-bezier(0.16,1,0.3,1),background-color 160ms cubic-bezier(0.16,1,0.3,1)}.ds-cell input::placeholder{color:var(--text-3,#5f6470);font-weight:450}.ds-cell input:focus{border-style:solid;border-color:var(--focus,#2c3b57);box-shadow:0 0 0 1px var(--focus,#2c3b57);background:var(--surface,#fafaf7)}.ds-done input{border-style:solid;background:var(--surface,#fafaf7)}.ds-seal{position:absolute;top:-0.4375rem;right:-0.4375rem;display:grid;place-items:center;width:1.375rem;height:1.375rem;border-radius:0.375rem;background:var(--shu,#c23a22);color:var(--on-shu,#fff);font-size:0.75rem;font-weight:750;box-shadow:0 0 0 2px var(--bg,#f2f2ee);transform:rotate(-8deg);pointer-events:none;animation:ds-seal-press 420ms cubic-bezier(0.16,1,0.3,1) both}@keyframes ds-seal-press{0%{opacity:0;transform:scale(1.6) rotate(-16deg)}55%{opacity:1;transform:scale(0.92) rotate(-7deg)}100%{opacity:1;transform:scale(1) rotate(-8deg)}}@media (prefers-reduced-motion:reduce){.ds-seal{animation:none}}"
+      "refersTo": "exercise-card",
+      "description": "Signature: name, last time, weight stepper and reps cells; logged sets carry an orange done-dot.",
+      "html": "<section class=\"ds-ex\"><h3 class=\"ds-ex-name\">Incline dumbbell press <span class=\"ds-ex-count\">2/3</span></h3><p class=\"ds-ex-last\">Last time <strong>10 · 9 · 9 @ 22.5 kg</strong></p><div class=\"ds-ex-row\"><span class=\"ds-ex-label\">Weight</span><button class=\"ds-step\" aria-label=\"Decrease\">−</button><span class=\"ds-ex-num\">25 <small>kg</small></span><button class=\"ds-step\" aria-label=\"Increase\">+</button></div><div class=\"ds-ex-row\"><span class=\"ds-ex-label\">Reps</span><span class=\"ds-cell is-done\">9<i>1</i></span><span class=\"ds-cell is-done\">8<i>2</i></span><input class=\"ds-cell\" placeholder=\"9\" aria-label=\"Set 3 reps, last time 9\"></div></section>",
+      "css": ".ds-ex { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; padding: 14px 16px 16px; border-radius: 12px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.06); font-variant-numeric: tabular-nums; } .ds-ex-name { margin: 0; display: flex; justify-content: space-between; font-size: 22px; font-weight: 700; } .ds-ex-count { font-size: 15px; font-weight: 500; color: #6c6c70; } .ds-ex-last { margin: 2px 0 0; font-size: 15px; color: #6c6c70; } .ds-ex-last strong { color: #000; font-weight: 600; } .ds-ex-row { display: flex; align-items: center; gap: 10px; margin-top: 14px; } .ds-ex-label { width: 56px; font-size: 13px; font-weight: 500; color: #6c6c70; } .ds-step { width: 44px; height: 44px; border: 0; border-radius: 10px; background: #e9e9ee; color: #000; font-size: 22px; cursor: pointer; } .ds-step:active { transform: scale(0.92); opacity: 0.6; } .ds-step:focus-visible { outline: 2px solid #c93400; outline-offset: 2px; } .ds-ex-num { min-width: 90px; text-align: center; font-size: 26px; font-weight: 600; } .ds-ex-num small { font-size: 15px; font-weight: 400; color: #6c6c70; } .ds-cell { position: relative; display: grid; place-items: center; box-sizing: border-box; width: 60px; height: 56px; border: 1px solid #8e8e93; border-radius: 10px; background: #fff; text-align: center; font: inherit; font-size: 26px; font-weight: 600; } .ds-cell::placeholder { color: #6c6c70; font-weight: 400; } .ds-cell:focus { outline: none; border-color: #c93400; box-shadow: 0 0 0 1px #c93400; } .ds-cell.is-done { border-color: transparent; background: #e9e9ee; } .ds-cell i { position: absolute; top: -7px; right: -7px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #ff9500; color: #000; font-size: 12px; font-style: normal; font-weight: 700; box-shadow: 0 0 0 2px #fff; }"
     },
     {
       "name": "Text Field",
       "kind": "input",
       "refersTo": "text-field",
-      "description": "Raised paper field with a control edge and indigo focus.",
-      "html": "<label class=\"ds-field\"><span>Workout name</span><input placeholder=\"Push day\"></label>",
-      "css": ".ds-field{display:block;font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-field span{display:block;margin-bottom:0.375rem;color:var(--text-2,#464b55);font-size:0.875rem;font-weight:600}.ds-field input{width:100%;min-height:3rem;padding:0 1rem;border:1px solid var(--rule-strong,#8c8c84);border-radius:0.625rem;background:var(--surface,#fafaf7);color:var(--ink,#1c1f26);font:400 1.0625rem/1.4 -apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-field input::placeholder{color:var(--text-3,#5f6470)}.ds-field input:focus{outline:none;border-color:var(--focus,#2c3b57);box-shadow:0 0 0 1px var(--focus,#2c3b57)}"
+      "description": "Labeled field with an \"e.g.\" placeholder in tertiary gray and a 3:1 edge.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Name</span><input class=\"ds-input\" placeholder=\"e.g. Push day\"></label>",
+      "css": ".ds-field { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: block; } .ds-field-label { display: block; margin: 0 0 6px; padding: 0 16px; font-size: 13px; font-weight: 500; color: #6c6c70; } .ds-input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 16px; border: 1px solid transparent; border-radius: 10px; background: #fff; font: inherit; font-size: 17px; color: #000; box-shadow: 0 0 0 1px #8e8e93; caret-color: #ff9500; } .ds-input::placeholder { color: #6c6c70; opacity: 1; } .ds-input:focus { outline: none; border-color: #c93400; box-shadow: 0 0 0 1px #c93400; }"
     },
     {
       "name": "Segmented Control",
-      "kind": "chip",
-      "refersTo": "segmented",
-      "description": "Two-option platform segmented control (kg / lbs).",
-      "html": "<div class=\"ds-seg\" role=\"radiogroup\"><label><input type=\"radio\" name=\"ds-u\" checked><span>kg</span></label><label><input type=\"radio\" name=\"ds-u\"><span>lbs</span></label></div>",
-      "css": ".ds-seg{display:grid;grid-template-columns:1fr 1fr;padding:0.1875rem;border-radius:0.75rem;background:var(--surface-2,#e9e9e3);font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-seg label{position:relative}.ds-seg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.ds-seg span{display:grid;place-items:center;min-height:2.75rem;border-radius:0.5625rem;font-weight:600;font-size:0.9375rem;color:var(--text-2,#464b55);transition:background-color 180ms cubic-bezier(0.16,1,0.3,1),color 180ms cubic-bezier(0.16,1,0.3,1)}.ds-seg input:checked+span{background:var(--surface,#fafaf7);color:var(--ink,#1c1f26);box-shadow:0 1px 3px rgba(16,20,28,0.12)}.ds-seg input:focus-visible+span{outline:2px solid var(--focus,#2c3b57);outline-offset:1px}"
+      "kind": "custom",
+      "refersTo": "segmented-control",
+      "description": "iOS segmented control for the kg / lbs setting.",
+      "html": "<div class=\"ds-seg\" role=\"radiogroup\" aria-label=\"Weight unit\"><label><input type=\"radio\" name=\"ds-unit\" checked><span>Kilograms (kg)</span></label><label><input type=\"radio\" name=\"ds-unit\"><span>Pounds (lbs)</span></label></div>",
+      "css": ".ds-seg { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: grid; grid-template-columns: 1fr 1fr; padding: 2px; border-radius: 9px; background: #e9e9ee; } .ds-seg label { position: relative; } .ds-seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; } .ds-seg span { display: grid; place-items: center; min-height: 44px; border-radius: 7px; font-size: 15px; font-weight: 500; color: #000; transition: background-color 200ms cubic-bezier(0.16,1,0.3,1), box-shadow 200ms cubic-bezier(0.16,1,0.3,1); } .ds-seg input:checked + span { background: #fff; font-weight: 600; box-shadow: 0 3px 8px rgba(0,0,0,0.12), 0 0 0 0.5px rgba(0,0,0,0.04); } .ds-seg input:focus-visible + span { outline: 2px solid #c93400; outline-offset: 1px; }"
     },
     {
       "name": "Tab Bar",
       "kind": "nav",
       "refersTo": "tab-bar",
-      "description": "Five-tab phone navigation; becomes a 15rem sidebar at 56rem.",
-      "html": "<nav class=\"ds-tabs\"><a aria-current=\"page\" href=\"#\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M12 13.2v4.6M9.7 15.5h4.6\"/></svg>Today</a><a href=\"#\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 9\"/><path d=\"M4.5 4.5V9H9M12 8v4.3l2.8 1.7\"/></svg>History</a><a href=\"#\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4v16h16\"/><path d=\"M7.5 15.5l3.5-4 3 2.5 5-6.5\"/></svg>Progress</a></nav>",
-      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule,#d8d8d0);background:var(--bar,rgba(242,242,238,0.86));-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%);font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.125rem;min-height:3.25rem;color:var(--text-3,#5f6470);text-decoration:none;font-size:min(0.6875rem,13px);font-weight:500}.ds-tabs a[aria-current=page]{color:var(--ink,#1c1f26);font-weight:650}.ds-tabs a:active{opacity:0.6}.ds-tabs a:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:-2px}"
+      "description": "Translucent bottom tab bar; active tab in deep orange.",
+      "html": "<nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"page\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2.5\"/><path d=\"M3.5 9.5h17M8 3v4M16 3v4M12 12.5v4M10 14.5h4\"/></svg>Today</a><a href=\"#\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4M12 8v4l3 2\"/></svg>History</a><a href=\"#\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4v16h16M7 15l4-4 3 3 5-6\"/></svg>Progress</a></nav>",
+      "css": ".ds-tabs { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: grid; grid-template-columns: repeat(3, 1fr); background: rgba(249,249,249,0.78); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); border-top: 0.5px solid #c6c6c8; } .ds-tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px; color: #6c6c70; text-decoration: none; font-size: 11px; font-weight: 500; letter-spacing: 0.01em; } .ds-tabs a[aria-current=\"page\"] { color: #c93400; font-weight: 600; } .ds-tabs a:active { opacity: 0.55; } .ds-tabs a:focus-visible { outline: 2px solid #c93400; outline-offset: -2px; }"
     },
     {
-      "name": "History Stamp Card",
-      "kind": "card",
-      "refersTo": "stamp-card",
-      "description": "Signature: month grid where each trained day is a tilted vermilion seal.",
-      "html": "<div class=\"ds-stamps\"><span class=\"ds-dow\">M</span><span class=\"ds-dow\">T</span><span class=\"ds-dow\">W</span><span class=\"ds-dow\">T</span><span class=\"ds-dow\">F</span><span class=\"ds-dow\">S</span><span class=\"ds-dow\">S</span><span class=\"ds-day\"><span class=\"ds-dseal\" style=\"--tilt:-8deg\">1</span></span><span class=\"ds-day\">2</span><span class=\"ds-day\"><span class=\"ds-dseal\" style=\"--tilt:-11deg\">3</span></span><span class=\"ds-day\">4</span><span class=\"ds-day\"><span class=\"ds-dseal\" style=\"--tilt:-5deg\">5</span></span><span class=\"ds-day ds-today\">6</span><span class=\"ds-day\">7</span></div>",
-      "css": ".ds-stamps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0.125rem;max-width:17rem;padding:0.5rem;border:1px solid var(--rule,#d8d8d0);border-radius:0.625rem;background:var(--surface,#fafaf7);font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif;font-variant-numeric:tabular-nums}.ds-dow{text-align:center;font-size:0.6875rem;font-weight:600;color:var(--text-3,#5f6470);padding-bottom:0.25rem}.ds-day{aspect-ratio:1;display:grid;place-items:center;font-size:0.8125rem;color:var(--text-3,#5f6470);border-radius:0.375rem}.ds-today{box-shadow:inset 0 0 0 1px var(--rule-strong,#8c8c84);color:var(--ink,#1c1f26);font-weight:600}.ds-dseal{display:grid;place-items:center;width:78%;aspect-ratio:1;border-radius:22%;background:var(--shu,#c23a22);color:var(--on-shu,#fff);font-weight:700;font-size:0.875rem;transform:rotate(var(--tilt,-8deg))}"
-    },
-    {
-      "name": "List Row",
+      "name": "History Calendar",
       "kind": "custom",
-      "refersTo": "list-row",
-      "description": "Hairline-ruled row on the ground: title, subtitle, chevron.",
-      "html": "<ul class=\"ds-list\"><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-main\"><span class=\"ds-row-title\">Push day</span><span class=\"ds-row-sub\">Bench press, Overhead press, Dips</span></span><svg class=\"ds-chev\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9.5 6l6 6-6 6\"/></svg></a></li></ul>",
-      "css": ".ds-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule,#d8d8d0);font-family:-apple-system, BlinkMacSystemFont, system-ui, sans-serif}.ds-list li{border-bottom:1px solid var(--rule,#d8d8d0)}.ds-row{display:flex;align-items:center;gap:0.875rem;min-height:4rem;padding:0.75rem 0;background:var(--bg,#f2f2ee);color:var(--ink,#1c1f26);text-decoration:none}.ds-row:active{background:var(--surface-2,#e9e9e3)}.ds-row:hover .ds-row-title{text-decoration:underline;text-decoration-color:var(--rule-strong,#8c8c84);text-underline-offset:0.2em}.ds-row:focus-visible{outline:2px solid var(--focus,#2c3b57);outline-offset:2px}.ds-row-main{display:flex;flex-direction:column;gap:0.125rem;flex:1;min-width:0}.ds-row-title{font-size:1.125rem;font-weight:650}.ds-row-sub{color:var(--text-2,#464b55);font-size:0.9375rem}.ds-chev{color:var(--rule-strong,#8c8c84);flex:none}"
+      "refersTo": "calendar-day-trained",
+      "description": "Month grid card; trained days are orange circles that open that workout.",
+      "html": "<div class=\"ds-cal\"><span class=\"ds-dow\">M</span><span class=\"ds-dow\">T</span><span class=\"ds-dow\">W</span><span class=\"ds-dow\">T</span><span class=\"ds-dow\">F</span><span class=\"ds-dow\">S</span><span class=\"ds-dow\">S</span><span>16</span><a href=\"#\" aria-label=\"Upper Body Strength, November 17\"><b>17</b></a><span>18</span><span>19</span><span>20</span><a href=\"#\" aria-label=\"Upper Body Strength, November 21\"><b>21</b></a><span>22</span></div>",
+      "css": ".ds-cal { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; padding: 10px 8px; border-radius: 12px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.06); font-variant-numeric: tabular-nums; } .ds-cal > span, .ds-cal > a { display: grid; place-items: center; aspect-ratio: 1; font-size: 15px; color: #000; text-decoration: none; border-radius: 50%; } .ds-cal .ds-dow { aspect-ratio: auto; padding-bottom: 4px; font-size: 11px; font-weight: 600; color: #6c6c70; } .ds-cal b { display: grid; place-items: center; width: 84%; aspect-ratio: 1; border-radius: 50%; background: #ff9500; color: #000; font-weight: 600; } .ds-cal a:active b { opacity: 0.6; } .ds-cal a:focus-visible { outline: 2px solid #c93400; outline-offset: 1px; }"
     }
   ],
   "narrative": {
-    "northStar": "The Stamp Card",
-    "overview": "Training as attendance. The app is a dojo keiko card kept in sumi ink on cool paper: every finished set is inked with a small vermilion seal, and every saved session earns its stamp on the month card. Everything else stays quiet so the numbers (weight and reps) are the largest, clearest marks on the page, readable at a glance between sets in uneven gym light.\n\nThe surface is flat and ruled rather than carded. Modules are divided by 1px hairlines, lists sit directly on the paper ground, and the few framed objects (the stamp card, chart cards, banners) carry a hairline border on a slightly raised paper, never a drop shadow. Controls are standard platform controls (tab bar, sheets, steppers, segmented control) drawn in the world's ink, so the app reads as an iPhone utility first and a stamp card second. It follows the system: light and dark come from `prefers-color-scheme` with no in-app switch, sizes are in rem so iOS Dynamic Type flows through (`font: -apple-system-body`), and `prefers-contrast: more` collapses secondary text to ink.\n\nThe system refuses the category default for fitness trackers: a dark dashboard with a neon accent and pill chips.",
+    "northStar": "The Native Logbook",
+    "overview": "Gym Log should feel like an app that came with the iPhone. Nothing is invented where iOS already has an answer. It uses grouped inset lists on the grouped gray, the system font with large bold titles, sheets that rise from the bottom, a translucent tab bar, a segmented control for the one setting, and swipe-left to delete. The owner glances at it between sets with tired hands, so recognition beats novelty. Every control should already be familiar before it is touched.\n\nIdentity lives in a single decision: **system orange is the only accent**, and it marks what you are doing right now. That covers the primary action, the active tab, a finished set, a day you trained. Everything else is black, white and Apple's grays. Numbers (weights and reps) are the largest, heaviest things in each card, because logging speed is the product.\n\nLight and dark follow the system setting, and there is no in-app appearance switch. Dark mode is true black at the base, with raised gray surfaces for cards and an extra step lighter inside sheets, matching iOS's elevated materials.",
     "keyCharacteristics": [
-      "One vermilion, spent only on seals, stamped days, the primary Save action and the \"Best\" label.",
-      "Hairline-ruled modules on a flat paper ground; no drop-shadowed cards.",
-      "Tabular numerals everywhere; numbers outrank every label.",
-      "Platform controls at 44px minimum, clamped so Dynamic Type grows them without breaking rows.",
-      "Springs, not durations, for everything the hand moves; one 420ms seal press for the signature moment."
+      "Grouped inset lists and cards (12px corners) on the grouped background, with thin separators inset 16px from the leading edge.",
+      "The system font only; a 34px bold large title on every screen; tabular numerals everywhere.",
+      "One accent, system orange, used as a fill with black text, or as a deeper orange when it is text.",
+      "44px minimum for every tap target, and number controls that grow with Dynamic Type up to a clamp.",
+      "Springs for anything that moves (sheets, swipe rows, new sets and exercises), all interruptible, all instant under Reduce Motion."
     ],
     "rules": [
       {
-        "name": "The One Seal Rule",
-        "body": "Vermilion appears only as a seal (done set, stamped day, the sidebar brand mark) or on the single primary Save action and the \"Best\" label. Never use it for decoration, headings, selection states, or anything destructive.",
+        "name": "The One Accent Rule",
+        "body": "Orange is the only hue besides destructive red. A second accent, a gradient or a colored section background is never allowed. If something needs emphasis and isn't \"now\", use weight or size.",
         "section": "colors"
       },
       {
-        "name": "The Separate Danger Rule",
-        "body": "Destructive actions use `danger` on `danger-wash`, never vermilion. A seal means \"done\"; it must never also mean \"delete\".",
+        "name": "The Fill-or-Text Rule",
+        "body": "Orange as a surface uses #ff9500 or #ff9f0a under black text. Orange as text or a line on a light surface uses #c93400. Never put white text on orange.",
         "section": "colors"
       },
       {
-        "name": "The Two-Edge Rule",
-        "body": "Hairlines (`hairline`) divide; control edges (`control-edge`) bound things you can touch. Never draw a control with a hairline, or it falls below 3:1.",
+        "name": "The Hint Is Not a Value Rule",
+        "body": "Placeholders use Tertiary Label. Text fields say \"e.g. …\", and number fields show last time's figure as a hint only. Nothing in a placeholder is ever saved.",
         "section": "colors"
       },
       {
         "name": "The Numbers First Rule",
-        "body": "Within an exercise, the numerals are the largest type; nothing in the block may outsize the Numeral role except the exercise name.",
+        "body": "Within an exercise card, the weight and the reps are always larger and heavier than the label beside them. If a design makes \"Weight\" louder than \"25\", it is wrong.",
         "section": "typography"
       },
       {
-        "name": "The Capped Growth Rule",
-        "body": "Type and controls are in rem so Dynamic Type flows through, but anything inside a fixed-width row is capped with `min()` or `clamp()` (numerals at 34px, tab labels at 13px, controls 44–52px, cells 60–76px).",
-        "section": "typography"
-      },
-      {
-        "name": "The Floating-Only Rule",
-        "body": "Only sheets, popovers, tooltips and the selected segment cast a shadow. Cards, cells, lists and banners stay flat, framed by a hairline when they need a frame.",
+        "name": "The One Material Rule",
+        "body": "Only the navigation layer is translucent. Content, cards and sheets are opaque.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** keep vermilion to seals, stamped days, the one primary Save action and the \"Best\" label (The One Seal Rule).",
-      "**Do** put white text on light-mode vermilion (#c23a22) and indigo-black text on dark-mode vermilion (#ee6a4c).",
-      "**Do** divide modules with 1px hairlines and bound controls with the control edge (The Two-Edge Rule).",
-      "**Do** set every number in tabular numerals and make weight and reps the largest type in an exercise block.",
-      "**Do** size in rem for Dynamic Type and clamp touch controls (44–52px) and cells (60–76px).",
-      "**Do** use the shared spring presets for anything that moves under the hand, and honour reduced motion and increased contrast.",
-      "**Do** name position with a plain guide line (\"N of M sets done\") under the title."
+      "Do use an existing iOS pattern before inventing one: grouped lists, sheets, segmented controls, swipe actions, a large title.",
+      "Do keep every tap target at 44px or more, including icon buttons.",
+      "Do put orange fills under black text (9.5:1), and use #c93400 for orange text on light surfaces.",
+      "Do write placeholders as \"e.g. …\" in Tertiary Label, and never save them.",
+      "Do drive all motion through the shared spring so it can be interrupted, and make it instant under Reduce Motion.",
+      "Do give dark-mode sheets the elevated grays (#1c1c1e background, #2c2c2e cells)."
     ],
     "donts": [
-      "**Don't** use vermilion for destructive actions, errors, headings or selection; use `danger` on `danger-wash`.",
-      "**Don't** put drop shadows on cards, cells or list rows; only floating layers cast shadows.",
-      "**Don't** make the session header sticky; keep the Save bar as the one sticky element in the editor.",
-      "**Don't** add an in-app appearance switch; light and dark follow the system.",
-      "**Don't** add eyebrows or kickers above titles.",
-      "**Don't** drift into the category default: a dark dashboard with a neon accent and pill chips."
+      "Don't add a second accent color, gradients or tinted section backgrounds.",
+      "Don't use iOS's translucent gray for text or placeholders. Use the solid tertiary label, which passes 4.5:1.",
+      "Don't put white text on orange.",
+      "Don't apply blur anywhere except the navigation material.",
+      "Don't use Apple logos, trademarks or copied Apple assets. The style is matched, never the brand.",
+      "Don't bring back the retired Stamp Card details (tilted seals, indigo, vermilion, paper tones)."
     ]
   }
 }

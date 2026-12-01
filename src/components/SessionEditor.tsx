@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type RefObject } from 'react'
 import type { Exercise, LoggedSet, Session, SessionExercise, StoreData, Unit } from '../lib/types'
 import { useStore } from '../lib/store'
 import { addExercise, newSessionExercise, uid } from '../lib/actions'
@@ -6,7 +6,7 @@ import { describeSets, doneSets, lastTime } from '../lib/stats'
 import { formatNumber } from '../lib/units'
 import { Spring, SPRING_FLICK } from '../lib/spring'
 import { ExerciseInput } from './ExerciseInput'
-import { CountStepper, WeightStepper } from './Fields'
+import { CountStepper, WeightStepper, selectOnFocus } from './Fields'
 import { Icon } from './Icon'
 import { Sheet } from './Sheet'
 import { SwipeRow } from './SwipeRow'
@@ -15,6 +15,7 @@ import { SwipeRow } from './SwipeRow'
 export function SessionEditor({ session, onChange }: { session: Session; onChange: (s: Session) => void }) {
   const { data, update } = useStore()
   const [detailId, setDetailId] = useState<string | null>(null)
+  const initialExerciseIds = useRef(new Set(session.exercises.map((e) => e.id)))
   const unit = data.settings.unit
 
   const setExercise = (id: string, fn: (e: SessionExercise) => SessionExercise) =>
@@ -40,6 +41,7 @@ export function SessionEditor({ session, onChange }: { session: Session; onChang
           key={ex.id}
           index={i}
           count={session.exercises.length}
+          animateIn={!initialExerciseIds.current.has(ex.id)}
           entry={ex}
           exercise={data.exercises.find((e) => e.id === ex.exerciseId)}
           data={data}
@@ -93,6 +95,7 @@ export function SessionEditor({ session, onChange }: { session: Session; onChang
 function ExerciseBlock({
   index,
   count,
+  animateIn,
   entry,
   exercise,
   data,
@@ -103,6 +106,7 @@ function ExerciseBlock({
 }: {
   index: number
   count: number
+  animateIn: boolean
   entry: SessionExercise
   exercise: Exercise | undefined
   data: StoreData
@@ -119,9 +123,15 @@ function ExerciseBlock({
   const addSet = () => onChange((e) => ({ ...e, sets: [...e.sets, { id: uid(), reps: null, weightKg: null }] }))
   const done = entry.sets.filter((s) => s.reps != null && s.reps > 0).length
   const initialIds = useRef(new Set(entry.sets.map((s) => s.id)))
+  const ref = useRef<HTMLElement>(null)
+  // An exercise added during the session rises into place.
+  useSpringIn(ref, animateIn, (el, v) => {
+    el.style.transform = `translateY(${(1 - v) * 16}px)`
+    el.style.opacity = String(Math.min(1, v / 0.5))
+  })
 
   return (
-    <section className="ex" aria-labelledby={`ex-${entry.id}`}>
+    <section ref={ref} className="ex" aria-labelledby={`ex-${entry.id}`}>
       <header className="ex-head">
         <h2 id={`ex-${entry.id}`} className="ex-name">
           {name}
@@ -182,6 +192,20 @@ function ExerciseBlock({
   )
 }
 
+/** Springs an element in from its first frame (progress 0 → 1). Instant under reduced motion. */
+function useSpringIn(ref: RefObject<HTMLElement | null>, enabled: boolean, apply: (el: HTMLElement, progress: number) => void) {
+  useEffect(() => {
+    const el = ref.current
+    if (!el || !enabled) return
+    const s = new Spring(0, (v) => apply(el, v / 100))
+    s.to(100, SPRING_FLICK, 0, () => {
+      el.style.transform = ''
+      el.style.opacity = ''
+    })
+    return () => s.stop()
+  }, [])
+}
+
 function RepsCell({
   set,
   index,
@@ -203,19 +227,10 @@ function RepsCell({
   const isDone = set.reps != null && set.reps > 0
 
   // A set added during the session springs in; sets present on first render don't.
-  useEffect(() => {
-    const el = ref.current
-    if (!el || !animateIn) return
-    const s = new Spring(0, (v) => {
-      el.style.transform = `scale(${0.6 + 0.4 * (v / 100)})`
-      el.style.opacity = String(Math.min(1, v / 60))
-    })
-    s.to(100, SPRING_FLICK, 0, () => {
-      el.style.transform = ''
-      el.style.opacity = ''
-    })
-    return () => s.stop()
-  }, [])
+  useSpringIn(ref, animateIn, (el, v) => {
+    el.style.transform = `scale(${0.6 + 0.4 * v})`
+    el.style.opacity = String(Math.min(1, v / 0.6))
+  })
 
   return (
     <div ref={ref} className={`cell${isDone ? ' is-done' : ''}`}>
@@ -228,17 +243,8 @@ function RepsCell({
         aria-label={`${exerciseName}, set ${index + 1} reps${ghost != null ? `, last time ${ghost}` : ''}`}
         placeholder={ghost != null ? String(ghost) : '–'}
         value={set.reps == null ? '' : String(set.reps)}
-        onFocus={(e) => {
-          // Tapping an empty set fills last time's reps, selected, so one digit replaces it.
-          // Write the DOM value synchronously so a keystroke that follows replaces it, never appends.
-          const t = e.currentTarget
-          if (set.reps == null && ghost != null) {
-            t.value = String(ghost)
-            onChange(ghost)
-          }
-          t.select()
-          requestAnimationFrame(() => document.activeElement === t && t.select())
-        }}
+        // Last time's reps stay a hint only: nothing is saved until a digit is typed.
+        onFocus={(e) => selectOnFocus(e.currentTarget)}
         onChange={(e) => {
           const digits = e.target.value.replace(/\D/g, '').slice(0, 3)
           onChange(digits === '' ? null : Number(digits))

@@ -104,9 +104,8 @@ const DOW = (() => {
   // 2024-01-01 was a Monday.
   return Array.from({ length: 7 }, (_, i) => f.format(new Date(2024, 0, 1 + i)))
 })()
-const TILTS = ['-8deg', '-4deg', '-11deg', '-6deg', '-2deg', '-9deg', '-5deg']
 
-/** The month as an attendance card: every trained day carries a seal. */
+/** The month as a calendar: every trained day is a filled circle that opens that workout. */
 function StampCard({ sessions }: { sessions: Session[] }) {
   const [y, m] = sessions[0].date.split('-').map(Number)
   const days = new Date(y, m, 0).getDate()
@@ -131,9 +130,7 @@ function StampCard({ sessions }: { sessions: Session[] }) {
         if (s)
           return (
             <a key={day} className="stamp" href={`#/history/${s.id}`} aria-label={`${s.name}, ${formatLong(s.date)}`}>
-              <span className="stamp-seal" style={{ ['--tilt' as string]: TILTS[day % TILTS.length] }}>
-                {day}
-              </span>
+              <span className="stamp-seal">{day}</span>
             </a>
           )
         return (
