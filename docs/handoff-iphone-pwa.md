@@ -63,3 +63,23 @@ The app currently only runs while the Mac serves it (`npm run dev` / `npm run pr
 ## Boundaries (unchanged from the original brief)
 
 Only edit inside this folder. No features beyond PRODUCT.md (no accounts, sync, social, AI, notifications). Ask before adding dependencies, deleting files, or changing the saved data format. No remote, push or deploy without explicit OK.
+
+## Status (2026-12-01, PWA session)
+
+Done and pushed. Public repo `Rikkos22git/gym-log`, live at **https://rikkos22git.github.io/gym-log/**.
+
+- History rewritten before the first push: author/committer are `Rikkos22git` with the GitHub noreply email; the owner's account name was scrubbed from this doc in every commit.
+- Hand-written service worker (`scripts/sw.js` → `dist/sw.js` via `scripts/build-sw.mjs`, no new dependency). It precaches all of `dist/`, serves cache-first, and a new deploy takes over on the next cold launch, with no UI.
+- Manifest, 180/192/512 PNG icons (full-bleed orange, iOS rounds the corners), standalone meta tags with status bar `default`, `base: './'`.
+- GitHub Actions deploy on push to `main`. The first run succeeded. All URLs return 200 on Pages.
+- Verified in Chromium, both locally under `/gym-log/` and on the live URL: SW controls the page, an offline reload works, the lazy Progress chunk loads offline, and logging + saving a workout offline shows it in History and Progress.
+- Local branches `apple-redesign` and `pwa` are merged and not pushed. Delete them once the owner agrees.
+
+### Still to do on the iPhone (owner)
+
+1. In the **old** address (Mac dev server), Settings → Export backup, if there is data worth keeping.
+2. Safari → https://rikkos22git.github.io/gym-log/ → Share → Add to Home Screen.
+3. Open the Home Screen app **once while online** so it caches itself, then Settings → Import the backup *inside the installed app*.
+4. Airplane Mode on: open the app, log and save a workout, check History and Progress.
+
+Not verified yet: real iPhone behavior (standalone launch, icon, keyboard, date picker, swipes, offline launch, and the update taking over after a deploy).
