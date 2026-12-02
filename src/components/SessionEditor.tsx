@@ -144,13 +144,16 @@ function ExerciseBlock({
         </button>
       </header>
       <p className="ex-last">
-        {prev ? (
-          <>
-            Last time <strong>{describeSets(prevSets, unit)}</strong>
-          </>
-        ) : (
-          'First time logging this'
-        )}
+        <Icon name="history" size={18} />
+        <span>
+          {prev ? (
+            <>
+              Last time <strong>{describeSets(prevSets, unit)}</strong>
+            </>
+          ) : (
+            'First time logging this'
+          )}
+        </span>
       </p>
 
       <div className="ex-row">
@@ -325,10 +328,16 @@ function SetDetails({
   )
 }
 
-/** "5 of 9 sets done", shown under the session date. */
+/** "5 of 9 sets done" as a status chip under the title; green once every set is done. */
 export function SetProgress({ session }: { session: Session }) {
   const total = session.exercises.reduce((n, e) => n + e.sets.length, 0)
   const done = session.exercises.reduce((n, e) => n + e.sets.filter((s) => s.reps != null && s.reps > 0).length, 0)
   if (total === 0) return null
-  return <p className="session-progress">{done === total ? `All ${total} sets done` : `${done} of ${total} sets done`}</p>
+  const all = done === total
+  return (
+    <span className={`chip${all ? ' chip-done' : ''}`}>
+      <Icon name="checkCircle" />
+      {all ? `All ${total} sets done` : `${done} of ${total} sets done`}
+    </span>
+  )
 }

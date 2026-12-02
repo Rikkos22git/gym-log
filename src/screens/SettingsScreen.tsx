@@ -4,6 +4,7 @@ import { exportData, parseData } from '../lib/storage'
 import { todayISO } from '../lib/dates'
 import type { StoreData, Unit } from '../lib/types'
 import { ConfirmSheet } from '../components/ConfirmSheet'
+import { Icon, type IconName } from '../components/Icon'
 
 const UNITS: { id: Unit; label: string }[] = [
   { id: 'kg', label: 'Kilograms (kg)' },
@@ -76,24 +77,55 @@ export function SettingsScreen() {
           Your workouts are stored only in this browser on this device. Export a backup now and then; import it to restore or to move to
           another device.
         </p>
-        <div className="button-row">
-          <button type="button" className="btn btn-secondary" onClick={download}>
-            Export backup
-          </button>
-          <button type="button" className="btn btn-secondary" onClick={() => fileRef.current?.click()}>
-            Import backup
-          </button>
-          <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => pick(e.target.files?.[0])} />
-        </div>
+        <ul className="list list-icons">
+          <li>
+            <button type="button" className="list-row list-row-action" onClick={download}>
+              <Icon name="upload" className="list-icon" />
+              <span className="list-main">
+                <span className="list-title">Export backup</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" className="list-row list-row-action" onClick={() => fileRef.current?.click()}>
+              <Icon name="download" className="list-icon" />
+              <span className="list-main">
+                <span className="list-title">Import backup</span>
+              </span>
+            </button>
+          </li>
+        </ul>
+        <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => pick(e.target.files?.[0])} />
         {message && (
           <p className={message.kind === 'error' ? 'form-error' : 'banner'} role={message.kind === 'error' ? 'alert' : 'status'}>
             {message.text}
           </p>
         )}
-        <p className="hint">
-          {data.sessions.length} saved {data.sessions.length === 1 ? 'workout' : 'workouts'} · {data.routines.length}{' '}
-          {data.routines.length === 1 ? 'plan' : 'plans'} · {data.exercises.length} {data.exercises.length === 1 ? 'exercise' : 'exercises'}
-        </p>
+      </section>
+
+      <section className="group" aria-labelledby="data-title">
+        <h2 className="group-title" id="data-title">
+          On this device
+        </h2>
+        <ul className="list list-icons">
+          {(
+            [
+              ['history', 'Saved workouts', data.sessions.length],
+              ['list', 'Plans', data.routines.length],
+              ['workouts', 'Exercises', data.exercises.length],
+            ] as [IconName, string, number][]
+          ).map(([icon, label, count]) => (
+            <li key={label}>
+              <div className="list-row list-row-static">
+                <Icon name={icon} className="list-icon" />
+                <span className="list-main">
+                  <span className="list-title">{label}</span>
+                </span>
+                <span className="list-figure">{count}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <ConfirmSheet

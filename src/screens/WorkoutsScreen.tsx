@@ -93,20 +93,25 @@ export function WorkoutsScreen() {
 
       {data.routines.length === 0 ? (
         <div className="empty">
+          <span className="empty-icon" aria-hidden="true">
+            <Icon name="list" />
+          </span>
           <p className="empty-title">No workouts yet</p>
           <p>A workout is a named group of exercises, like Push day: incline dumbbell press, 3 sets; overhead press, 3 sets.</p>
           <button type="button" className="btn btn-secondary" onClick={() => open(null)}>
+            <Icon name="plus" size={20} />
             Create your first workout
           </button>
         </div>
       ) : (
-        <ul className="list">
+        <ul className="list list-icons">
           {data.routines.map((r) => {
             const exs = r.exerciseIds.map((id) => data.exercises.find((e) => e.id === id)).filter((e): e is Exercise => !!e)
             return (
               <li key={r.id}>
                 <SwipeRow label={r.name} onDelete={() => setPendingDelete(r)}>
                   <button type="button" className="list-row list-row-button" onClick={() => open(r)}>
+                    <Icon name="list" className="list-icon" />
                     <span className="list-main">
                       <span className="list-title">{r.name}</span>
                       <span className="list-sub">{exs.map((e) => `${e.name} ×${e.defaultSets}`).join(', ') || 'No exercises'}</span>

@@ -83,3 +83,7 @@ Done and pushed. Public repo `Rikkos22git/gym-log`, live at **https://rikkos22gi
 4. Airplane Mode on: open the app, log and save a workout, check History and Progress.
 
 Not verified yet: real iPhone behavior (standalone launch, icon, keyboard, date picker, swipes, offline launch, and the update taking over after a deploy).
+
+## Update (2026-12-02): Plate Blue redesign
+
+Visual-only redesign (no data or feature changes): Plate Blue colors, floating capsule tab bar, icon rows, chips. See DESIGN.md. App icon and status-bar colors are now blue / `#f3f5f8` / `#0c0f14`. The new design reaches the phone through the service worker on the next cold launch; the **Home Screen icon only changes if the app is removed and re-added** (export a backup first, since removing it deletes its data).

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { navigate } from '../lib/nav'
 import { useStore } from '../lib/store'
 import { deleteSession, hasDoneSets, upsertSession } from '../lib/actions'
-import { formatLong } from '../lib/dates'
+import { formatLong, formatMonth } from '../lib/dates'
 import type { Session } from '../lib/types'
 import { SessionEditor, SetProgress } from '../components/SessionEditor'
 import { ConfirmSheet } from '../components/ConfirmSheet'
@@ -18,9 +18,11 @@ export function SessionScreen({ id }: { id: string }) {
   if (!saved || !draft) {
     return (
       <div className="screen">
-        <a className="back" href="#/history">
-          <Icon name="chevronLeft" /> History
-        </a>
+        <div className="detail-bar">
+          <a className="float-btn" href="#/history" aria-label="Back to History">
+            <Icon name="chevronLeft" />
+          </a>
+        </div>
         <div className="empty">
           <p className="empty-title">This workout no longer exists</p>
           <p>It may have been deleted.</p>
@@ -34,25 +36,40 @@ export function SessionScreen({ id }: { id: string }) {
 
   return (
     <div className="screen screen-session">
-      <a
-        className="back"
-        href="#/history"
-        onClick={(e) => {
-          if (dirty) {
-            e.preventDefault()
-            setConfirm('leave')
-          }
-        }}
-      >
-        <Icon name="chevronLeft" /> History
-      </a>
-      <header className="screen-head session-head">
-        <div className="session-title">
-          <h1>{draft.name}</h1>
-          <label className="date-field">
+      <div className="detail-bar">
+        <a
+          className="float-btn"
+          href="#/history"
+          aria-label="Back to History"
+          onClick={(e) => {
+            if (dirty) {
+              e.preventDefault()
+              setConfirm('leave')
+            }
+          }}
+        >
+          <Icon name="chevronLeft" />
+        </a>
+        <div className="float-group">
+          <button type="button" className="icon-btn icon-btn-danger" aria-label="Delete workout" onClick={() => setConfirm('delete')}>
+            <Icon name="trash" />
+          </button>
+        </div>
+      </div>
+      <header className="screen-head detail-head">
+        <p className="context">
+          <Icon name="history" size={18} />
+          History <span aria-hidden="true">/</span> {formatMonth(saved.date)}
+        </p>
+        <h1>{draft.name}</h1>
+        <div className="chips">
+          <label className="chip chip-date">
             <span className="visually-hidden">Workout date</span>
             <input type="date" value={draft.date} max="9999-12-31" onChange={(e) => e.target.value && setDraft({ ...draft, date: e.target.value })} />
-            <span aria-hidden="true">{formatLong(draft.date)}</span>
+            <span aria-hidden="true">
+              <Icon name="calendar" />
+              {formatLong(draft.date)}
+            </span>
           </label>
           <SetProgress session={draft} />
         </div>
@@ -70,14 +87,11 @@ export function SessionScreen({ id }: { id: string }) {
             navigate('history')
           }}
         >
+          {dirty && <Icon name="check" size={22} />}
           {dirty ? 'Save changes' : 'No changes'}
         </button>
         {dirty && !canSave && <p className="save-hint">A saved workout needs at least one set with reps.</p>}
       </div>
-
-      <button type="button" className="btn btn-destructive-text btn-block" onClick={() => setConfirm('delete')}>
-        Delete workout
-      </button>
 
       <ConfirmSheet
         open={confirm === 'delete'}

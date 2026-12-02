@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { Icon } from '../components/Icon'
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { useStore } from '../lib/store'
 import { loggedExerciseIds, progressSeries, type ProgressPoint } from '../lib/stats'
@@ -24,9 +25,13 @@ export function ProgressScreen({ initialExerciseId }: { initialExerciseId?: stri
 
       {options.length === 0 ? (
         <div className="empty">
+          <span className="empty-icon" aria-hidden="true">
+            <Icon name="progress" />
+          </span>
           <p className="empty-title">Your graphs start with your first saved workout</p>
           <p>Log and save a workout, then come back. After two sessions of the same exercise you'll see the trend.</p>
           <a className="btn btn-secondary" href="#/today">
+            <Icon name="today" size={20} />
             Go to Today
           </a>
         </div>
@@ -47,6 +52,9 @@ export function ProgressScreen({ initialExerciseId }: { initialExerciseId?: stri
 
           {points.length < 2 ? (
             <div className="empty">
+              <span className="empty-icon" aria-hidden="true">
+                <Icon name="trendUp" />
+              </span>
               <p className="empty-title">One session so far</p>
               <p>
                 {points[0]
@@ -117,7 +125,8 @@ function ChartCard({
         </div>
         <div className="chart-figure">
           <span className="chart-value">{format(latest.kg)}</span>
-          <span className="chart-delta">
+          <span className={`chart-delta${change > 0 ? ' is-up' : ''}`}>
+            {change > 0 && <Icon name="trendUp" size={16} />}
             {change === 0 ? 'Same as first session' : `${change > 0 ? '+' : '−'}${format(Math.abs(latest.kg - first.kg))} since ${formatShort(first.date)}`}
           </span>
         </div>

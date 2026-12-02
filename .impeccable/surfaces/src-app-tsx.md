@@ -7,22 +7,22 @@ related_targets: ["src/screens/TodayScreen.tsx"]
 
 # Surface: Gym Log app (all screens)
 
-Scope: the whole app shell and its five tabs (Today, History, Progress, Workouts, Settings). Mode: Operate.
-Audience/job: the owner, on iPhone between sets, logging weight and reps against last time; reviewing history and graphs later (also 1280px desktop).
-Constraints: standard platform controls (tab bar → sidebar on desktop, sheets, steppers, segmented control); 44pt targets; follows system light/dark; reduced motion respected.
-Memorable moment: the vermilion seal pressing onto a set the instant its reps are entered.
+Scope: the whole app shell and its five tabs (Today, History, Progress, Workouts, Settings), plus the History session detail. Mode: Operate.
+Audience/job: the owner, on iPhone between sets, logging weight and reps against last time; reviewing history and graphs later (also desktop).
+Constraints: visual-only redesign (no feature, data or model change); standard controls; 44pt targets; system light/dark; reduced motion/transparency respected; no GitHub branding or copied assets; no new dependencies.
+Memorable moment: the floating capsule tab bar whose active pill springs between tabs.
 Unresolved: none.
 
 ## Direction contract
 
-THESIS: Training as attendance. Every finished set is inked with a small vermilion seal; every saved session earns its stamp on the card. Refuses the category default of a dark dashboard with a neon accent and pill chips.
+THESIS: A calm, list-first iPhone tool where color only ever means something, structured like a modern code-review app's detail and list screens. Refuses the dark-dashboard-with-neon gym default and card-grid stat tiles.
 
-OWN-WORLD: Light: plain cool paper ground #F2F2EE, sumi ink #1C1F26, indigo #2C3B57 for secondary data and links, vermilion shu #D2462B only for seals, the primary action and personal bests. Dark: indigo-black #10141C ground, raised #182030, paper-white ink #ECEAE4, vermilion #EE6A4C. Hairline rules (1px) divide modules; no drop-shadowed cards. System sans (SF Pro) with tabular numerals; numbers are the largest type.
+OWN-WORLD: Plate Blue. Light: ground #f3f5f8, surface #ffffff, ink #14181f, secondary #5a6472, plate blue #1d5fd1 (selection, links, primary action), plate green #1b7f3b success, plate yellow #8a6100 warning, plate red #cc2a2a destructive. Dark: #0c0f14 / #171c24 / #eef1f5 / #a3adba, blue #5b9bff, green #4cc070, yellow #f2c230, red #ff6b6b. System font, tabular numerals. Outline icons (24 grid, 1.75 stroke) before every row title and on actions; filled icons only in the tab bar. Glass only on the floating layer.
 
-STORY: Open Today, tap Push day, every exercise appears with its planned set cells showing last time's reps faintly; tap a cell, it fills, a seal presses on; Save workout; History shows the stamp.
+STORY: Open Today, tap a workout row, log numbers, tap the floating Save capsule; History lists sessions as icon rows; tap one for a detail screen with a floating back button, context line, big title and chips.
 
-FIRST VIEWPORT: Today with a draft: workout name (30px bold) and date on one line block, Discard at top right; first exercise block: name 22px, Last time line in indigo, weight stepper (44px buttons), reps cells 62x56 with seals on done sets, +Set; Save workout (vermilion, 54px) pinned above the 5-tab bar.
+FIRST VIEWPORT: Today: 34px large title and date; workouts as a grouped section with a gray band header and full-width icon rows (dumbbell icon, name, exercise count, chevron); floating capsule tab bar (5 tabs, active pill) above the home indicator.
 
-FORM: Stamp Card (dojo keiko attendance card), grounded list position 6 of 7, seed:dd455dbcfe33424d. Raises: hairline rule system (from high-density web), guide line naming position in header (from lexicon), fixed-width tabular cells (from split-flap), History as whole-cell stamp grid (from event catalog). Signature interaction: seal press (scale 1.35→1, rotate -14°→-8°, ink opacity 0→1, spring), set cell springs in on +Set, sheets spring with drag-to-dismiss, swipe-to-delete rows.
+FORM: seed: none (pinned) — "Use them as the main visual reference, so the app ends up with a similar structure and feel. Add more icons so it feels livelier, and propose a new color scheme." Signature: the active pill springing between tabs in the floating capsule bar; floating glass back/action buttons on detail screens.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

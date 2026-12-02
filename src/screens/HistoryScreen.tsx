@@ -36,9 +36,13 @@ export function HistoryScreen() {
 
       {sorted.length === 0 ? (
         <div className="empty">
+          <span className="empty-icon" aria-hidden="true">
+            <Icon name="history" />
+          </span>
           <p className="empty-title">No saved workouts yet</p>
           <p>When you press Save workout on Today, the session lands here. Tap one to view or edit it.</p>
           <a className="btn btn-secondary" href="#/today">
+            <Icon name="today" size={20} />
             Go to Today
           </a>
         </div>
